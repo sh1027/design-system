@@ -1,0 +1,847 @@
+{
+  "name": "wa-academic",
+  "version": "1.0.0",
+  "released": "2026-11-26",
+  "color_space": "sRGB",
+  "channel_depth": 8,
+  "canonical_value": "tokens.*.hex; rgb is an equivalent 8-bit representation",
+  "description": "A role-based sRGB palette for academic figures, presentations, and reports.",
+  "tokens": {
+    "neutral.white": {
+      "hex": "#FFFFFF",
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "label": "White"
+    },
+    "neutral.100": {
+      "hex": "#EEEEEE",
+      "rgb": [
+        238,
+        238,
+        238
+      ],
+      "label": "Panel"
+    },
+    "neutral.300": {
+      "hex": "#CBCBCB",
+      "rgb": [
+        203,
+        203,
+        203
+      ],
+      "label": "Divider"
+    },
+    "neutral.500": {
+      "hex": "#909090",
+      "rgb": [
+        144,
+        144,
+        144
+      ],
+      "label": "Muted mark"
+    },
+    "neutral.700": {
+      "hex": "#666666",
+      "rgb": [
+        102,
+        102,
+        102
+      ],
+      "label": "Secondary text"
+    },
+    "neutral.900": {
+      "hex": "#2C2C2C",
+      "rgb": [
+        44,
+        44,
+        44
+      ],
+      "label": "Ink"
+    },
+    "near_neutral.warm": {
+      "hex": "#F4F1E9",
+      "rgb": [
+        244,
+        241,
+        233
+      ],
+      "label": "Warm"
+    },
+    "near_neutral.cool": {
+      "hex": "#E6ECEE",
+      "rgb": [
+        230,
+        236,
+        238
+      ],
+      "label": "Cool"
+    },
+    "blue.50": {
+      "hex": "#EFF6FD",
+      "rgb": [
+        239,
+        246,
+        253
+      ],
+      "label": "Blue 50"
+    },
+    "blue.100": {
+      "hex": "#CDE0F5",
+      "rgb": [
+        205,
+        224,
+        245
+      ],
+      "label": "Blue 100"
+    },
+    "blue.300": {
+      "hex": "#769DC6",
+      "rgb": [
+        118,
+        157,
+        198
+      ],
+      "label": "Blue 300"
+    },
+    "blue.500": {
+      "hex": "#0C528C",
+      "rgb": [
+        12,
+        82,
+        140
+      ],
+      "label": "Blue 500"
+    },
+    "blue.700": {
+      "hex": "#003A69",
+      "rgb": [
+        0,
+        58,
+        105
+      ],
+      "label": "Blue 700"
+    },
+    "blue.900": {
+      "hex": "#032543",
+      "rgb": [
+        3,
+        37,
+        67
+      ],
+      "label": "Blue 900"
+    },
+    "red.50": {
+      "hex": "#FEF2F2",
+      "rgb": [
+        254,
+        242,
+        242
+      ],
+      "label": "Red 50"
+    },
+    "red.100": {
+      "hex": "#FDD1D3",
+      "rgb": [
+        253,
+        209,
+        211
+      ],
+      "label": "Red 100"
+    },
+    "red.300": {
+      "hex": "#E89097",
+      "rgb": [
+        232,
+        144,
+        151
+      ],
+      "label": "Red 300"
+    },
+    "red.500": {
+      "hex": "#C34156",
+      "rgb": [
+        195,
+        65,
+        86
+      ],
+      "label": "Red 500"
+    },
+    "red.700": {
+      "hex": "#932A3C",
+      "rgb": [
+        147,
+        42,
+        60
+      ],
+      "label": "Red 700"
+    },
+    "red.900": {
+      "hex": "#601C27",
+      "rgb": [
+        96,
+        28,
+        39
+      ],
+      "label": "Red 900"
+    },
+    "gold.50": {
+      "hex": "#F7F5EC",
+      "rgb": [
+        247,
+        245,
+        236
+      ],
+      "label": "Gold 50"
+    },
+    "gold.100": {
+      "hex": "#E4DFC1",
+      "rgb": [
+        228,
+        223,
+        193
+      ],
+      "label": "Gold 100"
+    },
+    "gold.300": {
+      "hex": "#C7BB79",
+      "rgb": [
+        199,
+        187,
+        121
+      ],
+      "label": "Gold 300"
+    },
+    "gold.500": {
+      "hex": "#A49106",
+      "rgb": [
+        164,
+        145,
+        6
+      ],
+      "label": "Gold 500"
+    },
+    "gold.700": {
+      "hex": "#796B00",
+      "rgb": [
+        121,
+        107,
+        0
+      ],
+      "label": "Gold 700"
+    },
+    "gold.900": {
+      "hex": "#504601",
+      "rgb": [
+        80,
+        70,
+        1
+      ],
+      "label": "Gold 900"
+    },
+    "teal.50": {
+      "hex": "#EEF7F7",
+      "rgb": [
+        238,
+        247,
+        247
+      ],
+      "label": "Teal 50"
+    },
+    "teal.100": {
+      "hex": "#C8E5E4",
+      "rgb": [
+        200,
+        229,
+        228
+      ],
+      "label": "Teal 100"
+    },
+    "teal.300": {
+      "hex": "#7DBCBB",
+      "rgb": [
+        125,
+        188,
+        187
+      ],
+      "label": "Teal 300"
+    },
+    "teal.500": {
+      "hex": "#008C8C",
+      "rgb": [
+        0,
+        140,
+        140
+      ],
+      "label": "Teal 500"
+    },
+    "teal.700": {
+      "hex": "#006767",
+      "rgb": [
+        0,
+        103,
+        103
+      ],
+      "label": "Teal 700"
+    },
+    "teal.900": {
+      "hex": "#004344",
+      "rgb": [
+        0,
+        67,
+        68
+      ],
+      "label": "Teal 900"
+    },
+    "violet.50": {
+      "hex": "#F4F4FC",
+      "rgb": [
+        244,
+        244,
+        252
+      ],
+      "label": "Violet 50"
+    },
+    "violet.100": {
+      "hex": "#DBDBF4",
+      "rgb": [
+        219,
+        219,
+        244
+      ],
+      "label": "Violet 100"
+    },
+    "violet.300": {
+      "hex": "#B2B2E4",
+      "rgb": [
+        178,
+        178,
+        228
+      ],
+      "label": "Violet 300"
+    },
+    "violet.500": {
+      "hex": "#8582CC",
+      "rgb": [
+        133,
+        130,
+        204
+      ],
+      "label": "Violet 500"
+    },
+    "violet.700": {
+      "hex": "#615E9A",
+      "rgb": [
+        97,
+        94,
+        154
+      ],
+      "label": "Violet 700"
+    },
+    "violet.900": {
+      "hex": "#403E65",
+      "rgb": [
+        64,
+        62,
+        101
+      ],
+      "label": "Violet 900"
+    },
+    "green.50": {
+      "hex": "#F0F7F1",
+      "rgb": [
+        240,
+        247,
+        241
+      ],
+      "label": "Green 50"
+    },
+    "green.100": {
+      "hex": "#D0E4D3",
+      "rgb": [
+        208,
+        228,
+        211
+      ],
+      "label": "Green 100"
+    },
+    "green.300": {
+      "hex": "#86B18E",
+      "rgb": [
+        134,
+        177,
+        142
+      ],
+      "label": "Green 300"
+    },
+    "green.500": {
+      "hex": "#327745",
+      "rgb": [
+        50,
+        119,
+        69
+      ],
+      "label": "Green 500"
+    },
+    "green.700": {
+      "hex": "#1E572F",
+      "rgb": [
+        30,
+        87,
+        47
+      ],
+      "label": "Green 700"
+    },
+    "green.900": {
+      "hex": "#14381E",
+      "rgb": [
+        20,
+        56,
+        30
+      ],
+      "label": "Green 900"
+    },
+    "orange.50": {
+      "hex": "#FCF3ED",
+      "rgb": [
+        252,
+        243,
+        237
+      ],
+      "label": "Orange 50"
+    },
+    "orange.100": {
+      "hex": "#F2D9C5",
+      "rgb": [
+        242,
+        217,
+        197
+      ],
+      "label": "Orange 100"
+    },
+    "orange.300": {
+      "hex": "#DDA87D",
+      "rgb": [
+        221,
+        168,
+        125
+      ],
+      "label": "Orange 300"
+    },
+    "orange.500": {
+      "hex": "#BE7125",
+      "rgb": [
+        190,
+        113,
+        37
+      ],
+      "label": "Orange 500"
+    },
+    "orange.700": {
+      "hex": "#8F500E",
+      "rgb": [
+        143,
+        80,
+        14
+      ],
+      "label": "Orange 700"
+    },
+    "orange.900": {
+      "hex": "#5E350D",
+      "rgb": [
+        94,
+        53,
+        13
+      ],
+      "label": "Orange 900"
+    },
+    "magenta.50": {
+      "hex": "#FAF2F9",
+      "rgb": [
+        250,
+        242,
+        249
+      ],
+      "label": "Magenta 50"
+    },
+    "magenta.100": {
+      "hex": "#EED5EB",
+      "rgb": [
+        238,
+        213,
+        235
+      ],
+      "label": "Magenta 100"
+    },
+    "magenta.300": {
+      "hex": "#C896C3",
+      "rgb": [
+        200,
+        150,
+        195
+      ],
+      "label": "Magenta 300"
+    },
+    "magenta.500": {
+      "hex": "#984F92",
+      "rgb": [
+        152,
+        79,
+        146
+      ],
+      "label": "Magenta 500"
+    },
+    "magenta.700": {
+      "hex": "#71376D",
+      "rgb": [
+        113,
+        55,
+        109
+      ],
+      "label": "Magenta 700"
+    },
+    "magenta.900": {
+      "hex": "#492347",
+      "rgb": [
+        73,
+        35,
+        71
+      ],
+      "label": "Magenta 900"
+    }
+  },
+  "groups": {
+    "neutrals": [
+      {
+        "token": "neutral.white",
+        "label": "White",
+        "role": "Default figure and slide background"
+      },
+      {
+        "token": "neutral.100",
+        "label": "Panel",
+        "role": "Neutral panel fill or decorative grid"
+      },
+      {
+        "token": "neutral.300",
+        "label": "Divider",
+        "role": "Decorative dividers only"
+      },
+      {
+        "token": "neutral.500",
+        "label": "Muted mark",
+        "role": "Secondary graphical marks on white"
+      },
+      {
+        "token": "neutral.700",
+        "label": "Secondary text",
+        "role": "Secondary text on light backgrounds"
+      },
+      {
+        "token": "neutral.900",
+        "label": "Ink",
+        "role": "Text, axes, outlines, and control groups"
+      }
+    ],
+    "near_neutrals": [
+      {
+        "token": "near_neutral.warm",
+        "label": "Warm",
+        "role": "Warm page or callout background"
+      },
+      {
+        "token": "near_neutral.cool",
+        "label": "Cool",
+        "role": "Cool page or callout background"
+      }
+    ],
+    "accent_1": {
+      "token": "blue.500",
+      "family": "blue",
+      "label": "Blue",
+      "role": "Primary emphasis"
+    },
+    "accent_2": {
+      "token": "red.500",
+      "family": "red",
+      "label": "Red",
+      "role": "Secondary emphasis or comparison"
+    },
+    "extended": [
+      {
+        "order": 1,
+        "token": "gold.500",
+        "family": "gold",
+        "label": "Gold"
+      },
+      {
+        "order": 2,
+        "token": "teal.500",
+        "family": "teal",
+        "label": "Teal"
+      },
+      {
+        "order": 3,
+        "token": "violet.500",
+        "family": "violet",
+        "label": "Violet"
+      },
+      {
+        "order": 4,
+        "token": "green.500",
+        "family": "green",
+        "label": "Green"
+      },
+      {
+        "order": 5,
+        "token": "orange.500",
+        "family": "orange",
+        "label": "Orange"
+      },
+      {
+        "order": 6,
+        "token": "magenta.500",
+        "family": "magenta",
+        "label": "Magenta"
+      }
+    ]
+  },
+  "families": {
+    "blue": {
+      "label": "Blue",
+      "base": "blue.500",
+      "tones": [
+        "blue.50",
+        "blue.100",
+        "blue.300",
+        "blue.500",
+        "blue.700",
+        "blue.900"
+      ]
+    },
+    "red": {
+      "label": "Red",
+      "base": "red.500",
+      "tones": [
+        "red.50",
+        "red.100",
+        "red.300",
+        "red.500",
+        "red.700",
+        "red.900"
+      ]
+    },
+    "gold": {
+      "label": "Gold",
+      "base": "gold.500",
+      "tones": [
+        "gold.50",
+        "gold.100",
+        "gold.300",
+        "gold.500",
+        "gold.700",
+        "gold.900"
+      ]
+    },
+    "teal": {
+      "label": "Teal",
+      "base": "teal.500",
+      "tones": [
+        "teal.50",
+        "teal.100",
+        "teal.300",
+        "teal.500",
+        "teal.700",
+        "teal.900"
+      ]
+    },
+    "violet": {
+      "label": "Violet",
+      "base": "violet.500",
+      "tones": [
+        "violet.50",
+        "violet.100",
+        "violet.300",
+        "violet.500",
+        "violet.700",
+        "violet.900"
+      ]
+    },
+    "green": {
+      "label": "Green",
+      "base": "green.500",
+      "tones": [
+        "green.50",
+        "green.100",
+        "green.300",
+        "green.500",
+        "green.700",
+        "green.900"
+      ]
+    },
+    "orange": {
+      "label": "Orange",
+      "base": "orange.500",
+      "tones": [
+        "orange.50",
+        "orange.100",
+        "orange.300",
+        "orange.500",
+        "orange.700",
+        "orange.900"
+      ]
+    },
+    "magenta": {
+      "label": "Magenta",
+      "base": "magenta.500",
+      "tones": [
+        "magenta.50",
+        "magenta.100",
+        "magenta.300",
+        "magenta.500",
+        "magenta.700",
+        "magenta.900"
+      ]
+    }
+  },
+  "family_order": [
+    "blue",
+    "red",
+    "gold",
+    "teal",
+    "violet",
+    "green",
+    "orange",
+    "magenta"
+  ],
+  "tone_levels": [
+    50,
+    100,
+    300,
+    500,
+    700,
+    900
+  ],
+  "tone_roles": {
+    "50": "Background",
+    "100": "Pale fill",
+    "300": "Medium fill",
+    "500": "Base",
+    "700": "Dark / colored text on white",
+    "900": "Deep / colored text on near-neutral backgrounds"
+  },
+  "roles": {
+    "background": "neutral.white",
+    "plot_background": "neutral.white",
+    "text": "neutral.900",
+    "secondary_text": "neutral.700",
+    "axes": "neutral.900",
+    "control": "neutral.900",
+    "panel": "neutral.100",
+    "decorative_grid": "neutral.100",
+    "decorative_divider": "neutral.300",
+    "secondary_mark_on_white": "neutral.500",
+    "warm_background": "near_neutral.warm",
+    "cool_background": "near_neutral.cool",
+    "primary_accent": "blue.500",
+    "secondary_accent": "red.500",
+    "highlight_fill": "blue.100",
+    "link": "blue.500",
+    "visited_link": "magenta.500"
+  },
+  "series": {
+    "default": [
+      "blue.500",
+      "red.500",
+      "gold.500",
+      "teal.500",
+      "violet.500",
+      "green.500",
+      "orange.500",
+      "magenta.500"
+    ],
+    "recommended_three": [
+      "blue.500",
+      "red.500",
+      "gold.500"
+    ],
+    "recommended_four_with_control": [
+      "blue.500",
+      "red.500",
+      "gold.500",
+      "neutral.900"
+    ],
+    "matplotlib_markers": [
+      "o",
+      "s",
+      "^",
+      "D",
+      "v",
+      "P",
+      "X",
+      "*"
+    ],
+    "matplotlib_linestyles": [
+      "-",
+      "--",
+      "-.",
+      ":",
+      "--",
+      "-.",
+      ":",
+      "-"
+    ],
+    "notes": "This order is stable, not a guarantee of eight-way discrimination. Keep category assignments fixed. Prefer 3 chromatic series or 3 plus Ink when suitable; use markers, line styles or direct labels as well as color."
+  },
+  "platform_themes": {
+    "office": {
+      "dk1": "neutral.900",
+      "lt1": "neutral.white",
+      "dk2": "neutral.700",
+      "lt2": "near_neutral.warm",
+      "accent1": "blue.500",
+      "accent2": "red.500",
+      "accent3": "gold.500",
+      "accent4": "teal.500",
+      "accent5": "violet.500",
+      "accent6": "green.500",
+      "hlink": "blue.500",
+      "folHlink": "magenta.500"
+    },
+    "google_slides": {
+      "DARK1": "neutral.900",
+      "LIGHT1": "neutral.white",
+      "DARK2": "neutral.700",
+      "LIGHT2": "near_neutral.warm",
+      "ACCENT1": "blue.500",
+      "ACCENT2": "red.500",
+      "ACCENT3": "gold.500",
+      "ACCENT4": "teal.500",
+      "ACCENT5": "violet.500",
+      "ACCENT6": "green.500",
+      "HYPERLINK": "blue.500",
+      "FOLLOWED_HYPERLINK": "magenta.500"
+    },
+    "extra_chromatic_tokens": [
+      "orange.500",
+      "magenta.500"
+    ],
+    "notes": "Six chromatic accent slots hold Blue, Red, Gold, Teal, Violet, Green. Orange and Magenta remain available by explicit token/HEX. Platform-generated tints are not the canonical tone levels."
+  },
+  "usage_rules": [
+    "Use exact canonical sRGB HEX values; do not regenerate from names or approximate LCH.",
+    "Respect explicit user instructions, supplied templates and established scientific encodings.",
+    "Use white for data plot regions and Ink for body text and axes.",
+    "Use 500 for colored marks on white. All eight bases exceed 3:1 against white; that does not guarantee pairwise separation or WCAG compliance of a complete figure.",
+    "Use 700 for small colored text on white. Use Ink, Secondary text, or a 900 tone on warm/cool near-neutral backgrounds.",
+    "Use 50/100/300 for fills; add readable text and a sufficiently contrasting outline when the boundary carries information.",
+    "Do not communicate categories, status or values by color alone. Add markers, line styles, labels or patterns.",
+    "Do not treat the categorical order or the six tone steps as a perceptually uniform continuous color map.",
+    "Avoid arbitrary new colors and preserve meaning-to-color assignments across a figure series or deck.",
+    "Assess the actual background, size, adjacency and output medium. CVD simulations are model checks, not certification."
+  ],
+  "accessibility_audit": "accessibility.json",
+  "usage_specification": "WA-ACADEMIC.md"
+}

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!-- wa-academic 1.0.0; generated from ../wa-academic.json. Color scheme only. -->
+<a:clrScheme xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" name="wa-academic">
+  <a:dk1><a:srgbClr val="2C2C2C"/></a:dk1>
+  <a:lt1><a:srgbClr val="FFFFFF"/></a:lt1>
+  <a:dk2><a:srgbClr val="666666"/></a:dk2>
+  <a:lt2><a:srgbClr val="F4F1E9"/></a:lt2>
+  <a:accent1><a:srgbClr val="0C528C"/></a:accent1>
+  <a:accent2><a:srgbClr val="C34156"/></a:accent2>
+  <a:accent3><a:srgbClr val="A49106"/></a:accent3>
+  <a:accent4><a:srgbClr val="008C8C"/></a:accent4>
+  <a:accent5><a:srgbClr val="8582CC"/></a:accent5>
+  <a:accent6><a:srgbClr val="327745"/></a:accent6>
+  <a:hlink><a:srgbClr val="0C528C"/></a:hlink>
+  <a:folHlink><a:srgbClr val="984F92"/></a:folHlink>
+</a:clrScheme>

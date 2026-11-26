@@ -1,0 +1,15 @@
+# wa-academic 1.0.0 — generated from the canonical JSON.
+# Six-digit color values omit the hash because mplstyle uses it for comments.
+# The color/marker/line cycle repeats after eight; label categories directly.
+axes.prop_cycle: cycler('color', ['0C528C', 'C34156', 'A49106', '008C8C', '8582CC', '327745', 'BE7125', '984F92']) + cycler('marker', ['o', 's', '^', 'D', 'v', 'P', 'X', '*']) + cycler('linestyle', ['-', '--', '-.', ':', '--', '-.', ':', '-'])
+figure.facecolor: FFFFFF
+axes.facecolor: FFFFFF
+savefig.facecolor: FFFFFF
+text.color: 2C2C2C
+axes.labelcolor: 2C2C2C
+axes.edgecolor: 2C2C2C
+xtick.color: 2C2C2C
+ytick.color: 2C2C2C
+grid.color: EEEEEE
+grid.linewidth: 0.6
+axes.grid: False

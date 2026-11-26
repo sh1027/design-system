@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "name": "design-system",
+  "default_palette": "wa-academic",
+  "palettes": {
+    "wa-academic": {
+      "definition": "color/palettes/wa-academic/wa-academic.json",
+      "guidelines": "color/palettes/wa-academic/WA-ACADEMIC.md",
+      "preview": "color/palettes/wa-academic/swatches.svg"
+    }
+  }
+}

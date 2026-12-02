@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1123" height="794" viewBox="0 0 841.8898 595.2756" role="img" aria-labelledby="title desc">
+<title id="title">Kimono Vivid palette</title>
+<desc id="desc">Seven neutrals, two near-neutrals, two main accents and four ordered extended colors. Each base has its own color, white and black content in linear sRGB.</desc>
+<rect x="0.00" y="0.00" width="841.89" height="595.28" fill="#FFFFFF"/>
+<text x="38.00" y="54.00" font-family="Bitstream Vera Sans, DejaVu Sans, sans-serif" font-size="30.00" font-weight="400" text-anchor="start" fill="#202020">Kimono Vivid</text>
+<text x="38.00" y="77.00" font-family="Bitstream Vera Sans, DejaVu Sans, sans-serif" font-size="10.60" font-weight="400" text-anchor="start" fill="#666666">A kimono-inspired palette combining vivid accents with softer supporting colors</text>
+<text x="803.89" y="37.00" font-family="Bitstream Vera Sans, DejaVu Sans, sans-serif" font-size="8.80" font-weight="400" text-anchor="end" fill="#666666">v1.0.0</text>
+<rect x="38.00" y="96.00" width="765.89" height="0.55" fill="#CBCBCB"/>
+<text x="38.00" y="120.00" font-family="Bitstream Vera Sans, DejaVu Sans, sans-serif" font-size="13.00" font-weight="400" text-anchor="start" fill="#202020">Neutrals</text>
+<text x="590.00" y="120.00" font-family="Bitstream Vera Sans, DejaVu Sans, sans-serif" font-size="13.00" font-weight="400" text-anchor="start" fill="#202020">Near-neutrals</text>
+<rect x="38.00" y="133.00" width="63.00" height="25.00" fill="#FFFFFF" stroke="#CBCBCB" stroke-width="0.6"/>
+<text x="38.00" y="176.00" font-family="Bitstream Vera Sans, DejaVu Sans, sans-serif" font-size="8.60" font-weight="400" text-anchor="start" fill="#202020">White</text>
+<text x="38.00" y="192.00" font-family="Bitstream Vera Sans, DejaVu Sans, sans-serif" font-size="8.60" font-weight="400" text-anchor="start" fill="#666666">#FFFFFF</text>
+<rect x="111.00" y="133.00" width="63.00" height="25.00" fill="#EEEEEE"/>
+<text x="111.00" y="176.00" font-family="Bitstream Vera Sans, DejaVu Sans, sans-serif" font-size="8.60" font-weight="400" text-anchor="start" fill="#202020">Panel</text>
+<text x="111.00" y="192.00" font-family="Bitstream Vera Sans, DejaVu Sans, sans-serif" font-size="8.60" font-weight="400" text-anchor="start" fill="#666666">#EEEEEE</text>
+<rect x="184.00" y="133.00" width="63.00" height="25.00" fill="#CBCBCB"/>
+<text x="184.00" y="176.00" font-family="Bitstream Vera Sans, DejaVu Sans, sans-serif" font-size="8.60" font-weight="400" text-anchor="start" fill="#202020">Divider</text>
+<text x="184.00" y="192.00" font-family="Bitstream Vera Sans, DejaVu Sans, sans-serif" font-size="8.60" font-weight="400" text-anchor="start" fill="#666666">#CBCBCB</text>
+<rect x="257.00" y="133.00" width="63.00" height="25.00" fill="#909090"/>
+<text x="257.00" y="176.00" font-family="Bitstream Vera Sans, DejaVu Sans, sans-serif" font-size="8.60" font-weight="400" text-anchor="start" fill="#202020">Muted mark</text>
+<text x="257.00" y="192.00" font-family="Bitstream Vera Sans, DejaVu Sans, sans-serif" font-size="8.60" font-weight="400" text-anchor="start" fill="#666666">#909090</text>
+<rect x="330.00" y="133.00" width="63.00" height="25.00" fill="#666666"/>
+<text x="330.00" y="176.00" font-family="Bitstream Vera Sans, DejaVu Sans, sans-serif" font-size="8.60" font-weight="400" text-anchor="start" fill="#202020">Gray text</text>
+<text x="330.00" y="192.00" font-family="Bitstream Vera Sans, DejaVu Sans, sans-serif" font-size="8.60" font-weight="400" text-anchor="start" fill="#666666">#666666</text>
+<rect x="403.00" y="133.00" width="63.00" height="25.00" fill="#202020"/>
+<text x="403.00" y="176.00" font-family="Bitstream Vera Sans, DejaVu Sans, sans-serif" font-size="8.60" font-weight="400" text-anchor="start" fill="#202020">Ink</text>
+<text x="403.00" y="192.00" font-family="Bitstream Vera Sans, DejaVu Sans, sans-serif" font-size="8.60" font-weight="400" text-anchor="start" fill="#666666">#202020</text>
+<rect x="476.00" y="133.00" width="63.00" height="25.00" fill="#000000"/>
+<text x="476.00" y="176.00" font-family="Bitstream Vera Sans, DejaVu Sans, sans-serif" font-size="8.60" font-weight="400" text-anchor="start" fill="#202020">Black</text>
+<text x="476.00" y="192.00" font-family="Bitstream Vera Sans, DejaVu Sans, sans-serif" font-size="8.60" font-weight="400" text-anchor="start" fill="#666666">#000000</text>
+<rect x="590.00" y="133.00" width="102.00" height="25.00" fill="#F4F1E9"/>
+<text x="590.00" y="176.00" font-family="Bitstream Vera Sans, DejaVu Sans, sans-serif" font-size="9.20" font-weight="400" text-anchor="start" fill="#202020">Warm</text>
+<text x="590.00" y="192.00" font-family="Bitstream Vera Sans, DejaVu Sans, sans-serif" font-size="9.00" font-weight="400" text-anchor="start" fill="#666666">#F4F1E9</text>
+<rect x="702.00" y="133.00" width="102.00" height="25.00" fill="#E6ECEE"/>
+<text x="702.00" y="176.00" font-family="Bitstream Vera Sans, DejaVu Sans, sans-serif" font-size="9.20" font-weight="400" text-anchor="start" fill="#202020">Cool</text>
+<text x="702.00" y="192.00" font-family="Bitstream Vera Sans, DejaVu Sans, sans-serif" font-size="9.00" font-weight="400" text-anchor="start" fill="#666666">#E6ECEE</text>
+<text x="38.00" y="226.00" font-family="Bitstream Vera Sans, DejaVu Sans, sans-serif" font-size="14.00" font-weight="400" text-anchor="start" fill="#202020">Main accents</text>
+<rect x="38.00" y="241.00" width="371.94" height="68.00" fill="#2F7DC1"/>
+<text x="38.00" y="332.00" font-family="Bitstream Vera Sans, DejaVu Sans, sans-serif" font-size="12.20" font-weight="400" text-anchor="start" fill="#202020">A1 / Blue</text>
+<text x="409.94" y="332.00" font-family="Bitstream Vera Sans, DejaVu Sans, sans-serif" font-size="11.50" font-weight="400" text-anchor="end" fill="#202020">#2F7DC1</text>
+<rect x="431.94" y="241.00" width="371.94" height="68.00" fill="#E2421F"/>
+<text x="431.94" y="332.00" font-family="Bitstream Vera Sans, DejaVu Sans, sans-serif" font-size="12.20" font-weight="400" text-anchor="start" fill="#202020">A2 / Red</text>
+<text x="803.89" y="332.00" font-family="Bitstream Vera Sans, DejaVu Sans, sans-serif" font-size="11.50" font-weight="400" text-anchor="end" fill="#202020">#E2421F</text>
+<text x="38.00" y="375.00" font-family="Bitstream Vera Sans, DejaVu Sans, sans-serif" font-size="14.00" font-weight="400" text-anchor="start" fill="#202020">Extended / fixed order</text>
+<rect x="38.00" y="390.00" width="182.47" height="36.00" fill="#96B332"/>
+<text x="38.00" y="445.00" font-family="Bitstream Vera Sans, DejaVu Sans, sans-serif" font-size="10.20" font-weight="400" text-anchor="start" fill="#202020">E1 / Yellow green</text>
+<text x="38.00" y="464.00" font-family="Bitstream Vera Sans, DejaVu Sans, sans-serif" font-size="10.00" font-weight="400" text-anchor="start" fill="#202020">#96B332</text>
+<rect x="232.47" y="390.00" width="182.47" height="36.00" fill="#F8B400"/>
+<text x="232.47" y="445.00" font-family="Bitstream Vera Sans, DejaVu Sans, sans-serif" font-size="10.20" font-weight="400" text-anchor="start" fill="#202020">E2 / Gold</text>
+<text x="232.47" y="464.00" font-family="Bitstream Vera Sans, DejaVu Sans, sans-serif" font-size="10.00" font-weight="400" text-anchor="start" fill="#202020">#F8B400</text>
+<rect x="426.94" y="390.00" width="182.47" height="36.00" fill="#B168A8"/>
+<text x="426.94" y="445.00" font-family="Bitstream Vera Sans, DejaVu Sans, sans-serif" font-size="10.20" font-weight="400" text-anchor="start" fill="#202020">E3 / Purple</text>
+<text x="426.94" y="464.00" font-family="Bitstream Vera Sans, DejaVu Sans, sans-serif" font-size="10.00" font-weight="400" text-anchor="start" fill="#202020">#B168A8</text>
+<rect x="621.42" y="390.00" width="182.47" height="36.00" fill="#E86B79"/>
+<text x="621.42" y="445.00" font-family="Bitstream Vera Sans, DejaVu Sans, sans-serif" font-size="10.20" font-weight="400" text-anchor="start" fill="#202020">E4 / Coral</text>
+<text x="621.42" y="464.00" font-family="Bitstream Vera Sans, DejaVu Sans, sans-serif" font-size="10.00" font-weight="400" text-anchor="start" fill="#202020">#E86B79</text>
+<rect x="38.00" y="490.00" width="765.89" height="0.55" fill="#CBCBCB"/>
+<text x="38.00" y="512.00" font-family="Bitstream Vera Sans, DejaVu Sans, sans-serif" font-size="10.10" font-weight="400" text-anchor="start" fill="#202020">51 exact sRGB tokens: 7 neutrals, 2 near-neutrals and 6 color families with 7 tones each.</text>
+<text x="38.00" y="531.00" font-family="Bitstream Vera Sans, DejaVu Sans, sans-serif" font-size="9.50" font-weight="400" text-anchor="start" fill="#666666">Inspired by kimono color relationships; not measured reproductions of traditional color standards.</text>
+<text x="38.00" y="548.00" font-family="Bitstream Vera Sans, DejaVu Sans, sans-serif" font-size="9.50" font-weight="400" text-anchor="start" fill="#666666">Use 500 for fills, 600 for lines on white and 700 for small colored text on white.</text>
+<text x="38.00" y="575.28" font-family="Bitstream Vera Sans, DejaVu Sans, sans-serif" font-size="8.20" font-weight="400" text-anchor="start" fill="#666666">kimono-vivid | RGB Ostwald model | sRGB</text>
+<text x="803.89" y="575.28" font-family="Bitstream Vera Sans, DejaVu Sans, sans-serif" font-size="8.20" font-weight="400" text-anchor="end" fill="#666666">1 / 3</text>
+</svg>

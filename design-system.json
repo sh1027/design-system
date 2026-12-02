@@ -7,6 +7,11 @@
       "definition": "color/palettes/wa-academic/wa-academic.json",
       "guidelines": "color/palettes/wa-academic/WA-ACADEMIC.md",
       "preview": "color/palettes/wa-academic/swatches.svg"
+    },
+    "kimono-vivid": {
+      "definition": "color/palettes/kimono-vivid/kimono-vivid.json",
+      "guidelines": "color/palettes/kimono-vivid/KIMONO-VIVID.md",
+      "preview": "color/palettes/kimono-vivid/swatches.svg"
     }
   }
 }

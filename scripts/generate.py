@@ -1,15 +1,35 @@
 #!/usr/bin/env python3
-"""Render deterministic wa-academic adapters from its canonical JSON."""
+"""Check or render generated palette adapters; preserve static palette assets."""
 from __future__ import annotations
 
 import argparse
 import hashlib
 import json
 from pathlib import Path
+import sys
+
+sys.dont_write_bytecode = True
 
 ROOT = Path(__file__).resolve().parents[1]
 PALETTE = ROOT / "color/palettes/wa-academic"
 SOURCE = PALETTE / "wa-academic.json"
+KNOWN_PALETTES = {
+    "wa-academic": PALETTE,
+    "kimono-vivid": ROOT / "color/palettes/kimono-vivid",
+}
+
+
+def palette_sources(registry: dict) -> dict[str, Path]:
+    """Resolve only the supported, explicitly registered canonical sources."""
+    sources = {}
+    for name, entry in registry["palettes"].items():
+        if name not in KNOWN_PALETTES:
+            raise ValueError(f"Unsupported registered palette: {name}")
+        expected = KNOWN_PALETTES[name] / f"{name}.json"
+        if (ROOT / entry["definition"]).resolve() != expected:
+            raise ValueError(f"Canonical definition path changed: {name}")
+        sources[name] = expected
+    return sources
 
 
 def render_adapters(definition: dict) -> dict[str, str]:
@@ -89,45 +109,71 @@ def render_adapters(definition: dict) -> dict[str, str]:
     }
 
 
-def refresh_manifest() -> None:
-    manifest = PALETTE / "MANIFEST.sha256"
+def render_palette_adapters(name: str, definition: dict) -> dict[str, str]:
+    """Return generated adapters, or no outputs for an explicitly static palette."""
+    if definition["name"] != name:
+        raise ValueError(f"Palette name mismatch: {name}")
+    if name == "wa-academic":
+        return render_adapters(definition)
+    if name == "kimono-vivid":
+        # These released files are maintained directly and checked by validate.py.
+        return {}
+    raise ValueError(f"Unsupported registered palette: {name}")
+
+
+def refresh_manifest(palette_dir: Path) -> None:
+    manifest = palette_dir / "MANIFEST.sha256"
     files = sorted(
-        (path for path in PALETTE.rglob("*")
+        (path for path in palette_dir.rglob("*")
          if path.is_file() and path != manifest
          and "__pycache__" not in path.parts and path.suffix != ".pyc"),
-        key=lambda path: path.relative_to(PALETTE).as_posix(),
+        key=lambda path: path.relative_to(palette_dir).as_posix(),
     )
-    lines = [f"{hashlib.sha256(path.read_bytes()).hexdigest()}  {path.relative_to(PALETTE).as_posix()}" for path in files]
+    lines = [f"{hashlib.sha256(path.read_bytes()).hexdigest()}  {path.relative_to(palette_dir).as_posix()}" for path in files]
     manifest.write_bytes(("\n".join(lines) + "\n").encode("utf-8"))
-    print(f"Refreshed SHA-256 manifest for {len(files)} palette assets.")
+    print(f"Refreshed {palette_dir.name} SHA-256 manifest for {len(files)} palette assets.")
 
 
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     modes = parser.add_mutually_exclusive_group()
-    modes.add_argument("--check", action="store_true", help="check without writing (default)")
+    modes.add_argument("--check", action="store_true", help="check generated adapters without writing (default)")
     modes.add_argument("--write", action="store_true", help="write generated adapters; review other release assets separately")
     modes.add_argument("--refresh-manifest", action="store_true", help="refresh checksums for reviewed palette assets after checking generated adapters")
     args = parser.parse_args()
-    definition = json.loads(SOURCE.read_text(encoding="utf-8"))
+    registry = json.loads((ROOT / "design-system.json").read_text(encoding="utf-8"))
+    rendered = []
+    for name, source in palette_sources(registry).items():
+        definition = json.loads(source.read_text(encoding="utf-8"))
+        rendered.append((source.parent, definition, render_palette_adapters(name, definition)))
     stale = []
-    for relative, content in render_adapters(definition).items():
-        path = PALETTE / relative
-        if args.write:
-            path.parent.mkdir(parents=True, exist_ok=True)
-            path.write_bytes(content.encode("utf-8"))
-        elif not path.is_file() or path.read_bytes() != content.encode("utf-8"):
-            stale.append(relative)
+    for palette_dir, definition, adapters in rendered:
+        for relative, content in adapters.items():
+            path = palette_dir / relative
+            if args.write:
+                path.parent.mkdir(parents=True, exist_ok=True)
+                path.write_bytes(content.encode("utf-8"))
+            elif not path.is_file() or path.read_bytes() != content.encode("utf-8"):
+                stale.append(f"{definition['name']}/{relative}")
     if stale:
         print("Adapter mismatch: " + ", ".join(stale))
         return 1
-    print(f"{'Generated' if args.write else 'Verified'} 5 adapters from {definition['name']} {definition['version']}.")
+    for _, definition, adapters in rendered:
+        if adapters:
+            print(f"{'Generated' if args.write else 'Verified'} {len(adapters)} adapters from {definition['name']} {definition['version']}.")
+        else:
+            print(f"Static assets: {definition['name']} {definition['version']} (not generated or compared here; validate with scripts/validate.py).")
     if args.write:
         print("Review the preview, audit, guide, and Python module, then use --refresh-manifest before committing.")
     elif args.refresh_manifest:
-        refresh_manifest()
+        for palette_dir, _, _ in rendered:
+            refresh_manifest(palette_dir)
     return 0
 
 
 if __name__ == "__main__":
-    raise SystemExit(main())
+    try:
+        raise SystemExit(main())
+    except (ValueError, KeyError, OSError) as error:
+        print(f"Generation failed: {error}", file=sys.stderr)
+        raise SystemExit(1)

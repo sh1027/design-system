@@ -1,0 +1,1458 @@
+{
+  "name": "kimono-vivid",
+  "display_name": "Kimono Vivid",
+  "version": "1.0.0",
+  "status": "stable",
+  "created": "2026-12-02",
+  "updated": "2026-12-02",
+  "description": "A kimono-inspired palette combining vivid accents with softer supporting colors.",
+  "color_space": "sRGB",
+  "channel_depth": 8,
+  "canonical_values": "tokens.*.hex",
+  "construction": {
+    "model": "Ostwald RGB decomposition (Koenderink et al. 2015, Appendix B)",
+    "working_space": "linear sRGB; explicitly chosen for this implementation",
+    "formula": "w=min(RGB); k=1-max(RGB); c=max(RGB)-min(RGB); F=(RGB-w)/c; RGB=c*F+w*[1,1,1]+k*[0,0,0]",
+    "base_policy": "Keep the six approved base HEX values. Each family has its own full-color, white and black fractions in linear sRGB.",
+    "tone_construction": {
+      "50": {
+        "operation": {
+          "retained_base": 0.1,
+          "destination": "white",
+          "added_destination": 0.9
+        }
+      },
+      "100": {
+        "operation": {
+          "retained_base": 0.3,
+          "destination": "white",
+          "added_destination": 0.7
+        }
+      },
+      "300": {
+        "operation": {
+          "retained_base": 0.65,
+          "destination": "white",
+          "added_destination": 0.35
+        }
+      },
+      "500": {
+        "operation": {
+          "retained_base": 1.0,
+          "destination": "black",
+          "added_destination": 0.0
+        }
+      },
+      "600": {
+        "operation": {
+          "retained_base": 0.5,
+          "destination": "black",
+          "added_destination": 0.5
+        }
+      },
+      "700": {
+        "operation": {
+          "retained_base": 0.3,
+          "destination": "black",
+          "added_destination": 0.7
+        }
+      },
+      "900": {
+        "operation": {
+          "retained_base": 0.12,
+          "destination": "black",
+          "added_destination": 0.88
+        }
+      }
+    },
+    "hue_note": "Each base supplies a full-color direction in linear RGB. The same white/black mixing operations are applied to all families, while their c/w/k fractions remain family-specific. Holding F fixed across tones does not imply constant perceptual hue in Oklab or other spaces.",
+    "quantization_note": "Base HEX values are preserved exactly. Derived tones are encoded and rounded to 8-bit sRGB; their target and realized c/w/k fractions are recorded separately for each family and level.",
+    "scope": "The Ostwald RGB model is used for tone construction. No historical color-atlas reconstruction, hue-number matching, equal perceptual spacing, equal luminance, aesthetic-harmony guarantee, or universal discrimination is claimed."
+  },
+  "tokens": {
+    "neutral.white": {
+      "hex": "#FFFFFF",
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "label": "White"
+    },
+    "neutral.100": {
+      "hex": "#EEEEEE",
+      "rgb": [
+        238,
+        238,
+        238
+      ],
+      "label": "Panel"
+    },
+    "neutral.300": {
+      "hex": "#CBCBCB",
+      "rgb": [
+        203,
+        203,
+        203
+      ],
+      "label": "Divider"
+    },
+    "neutral.500": {
+      "hex": "#909090",
+      "rgb": [
+        144,
+        144,
+        144
+      ],
+      "label": "Muted mark"
+    },
+    "neutral.700": {
+      "hex": "#666666",
+      "rgb": [
+        102,
+        102,
+        102
+      ],
+      "label": "Secondary text"
+    },
+    "neutral.900": {
+      "hex": "#202020",
+      "rgb": [
+        32,
+        32,
+        32
+      ],
+      "label": "Ink"
+    },
+    "neutral.black": {
+      "hex": "#000000",
+      "rgb": [
+        0,
+        0,
+        0
+      ],
+      "label": "Black for filled labels"
+    },
+    "near_neutral.warm": {
+      "hex": "#F4F1E9",
+      "rgb": [
+        244,
+        241,
+        233
+      ],
+      "label": "Warm"
+    },
+    "near_neutral.cool": {
+      "hex": "#E6ECEE",
+      "rgb": [
+        230,
+        236,
+        238
+      ],
+      "label": "Cool"
+    },
+    "blue.50": {
+      "hex": "#F4F6FA",
+      "rgb": [
+        244,
+        246,
+        250
+      ],
+      "label": "Blue 50"
+    },
+    "blue.100": {
+      "hex": "#DBE2EF",
+      "rgb": [
+        219,
+        226,
+        239
+      ],
+      "label": "Blue 100"
+    },
+    "blue.300": {
+      "hex": "#A3B9D9",
+      "rgb": [
+        163,
+        185,
+        217
+      ],
+      "label": "Blue 300"
+    },
+    "blue.500": {
+      "hex": "#2F7DC1",
+      "rgb": [
+        47,
+        125,
+        193
+      ],
+      "label": "Blue 500"
+    },
+    "blue.600": {
+      "hex": "#205A8D",
+      "rgb": [
+        32,
+        90,
+        141
+      ],
+      "label": "Blue 600"
+    },
+    "blue.700": {
+      "hex": "#17466F",
+      "rgb": [
+        23,
+        70,
+        111
+      ],
+      "label": "Blue 700"
+    },
+    "blue.900": {
+      "hex": "#0B2B48",
+      "rgb": [
+        11,
+        43,
+        72
+      ],
+      "label": "Blue 900"
+    },
+    "red.50": {
+      "hex": "#FCF4F4",
+      "rgb": [
+        252,
+        244,
+        244
+      ],
+      "label": "Red 50"
+    },
+    "red.100": {
+      "hex": "#F7DCDA",
+      "rgb": [
+        247,
+        220,
+        218
+      ],
+      "label": "Red 100"
+    },
+    "red.300": {
+      "hex": "#EDA7A2",
+      "rgb": [
+        237,
+        167,
+        162
+      ],
+      "label": "Red 300"
+    },
+    "red.500": {
+      "hex": "#E2421F",
+      "rgb": [
+        226,
+        66,
+        31
+      ],
+      "label": "Red 500"
+    },
+    "red.600": {
+      "hex": "#A62E14",
+      "rgb": [
+        166,
+        46,
+        20
+      ],
+      "label": "Red 600"
+    },
+    "red.700": {
+      "hex": "#83220D",
+      "rgb": [
+        131,
+        34,
+        13
+      ],
+      "label": "Red 700"
+    },
+    "red.900": {
+      "hex": "#551305",
+      "rgb": [
+        85,
+        19,
+        5
+      ],
+      "label": "Red 900"
+    },
+    "yellow_green.50": {
+      "hex": "#F7F9F4",
+      "rgb": [
+        247,
+        249,
+        244
+      ],
+      "label": "Yellow green 50"
+    },
+    "yellow_green.100": {
+      "hex": "#E6ECDB",
+      "rgb": [
+        230,
+        236,
+        219
+      ],
+      "label": "Yellow green 100"
+    },
+    "yellow_green.300": {
+      "hex": "#C3D2A4",
+      "rgb": [
+        195,
+        210,
+        164
+      ],
+      "label": "Yellow green 300"
+    },
+    "yellow_green.500": {
+      "hex": "#96B332",
+      "rgb": [
+        150,
+        179,
+        50
+      ],
+      "label": "Yellow green 500"
+    },
+    "yellow_green.600": {
+      "hex": "#6D8322",
+      "rgb": [
+        109,
+        131,
+        34
+      ],
+      "label": "Yellow green 600"
+    },
+    "yellow_green.700": {
+      "hex": "#556719",
+      "rgb": [
+        85,
+        103,
+        25
+      ],
+      "label": "Yellow green 700"
+    },
+    "yellow_green.900": {
+      "hex": "#36420C",
+      "rgb": [
+        54,
+        66,
+        12
+      ],
+      "label": "Yellow green 900"
+    },
+    "gold.50": {
+      "hex": "#FEF9F3",
+      "rgb": [
+        254,
+        249,
+        243
+      ],
+      "label": "Gold 50"
+    },
+    "gold.100": {
+      "hex": "#FDECDA",
+      "rgb": [
+        253,
+        236,
+        218
+      ],
+      "label": "Gold 100"
+    },
+    "gold.300": {
+      "hex": "#FAD2A0",
+      "rgb": [
+        250,
+        210,
+        160
+      ],
+      "label": "Gold 300"
+    },
+    "gold.500": {
+      "hex": "#F8B400",
+      "rgb": [
+        248,
+        180,
+        0
+      ],
+      "label": "Gold 500"
+    },
+    "gold.600": {
+      "hex": "#B68300",
+      "rgb": [
+        182,
+        131,
+        0
+      ],
+      "label": "Gold 600"
+    },
+    "gold.700": {
+      "hex": "#916700",
+      "rgb": [
+        145,
+        103,
+        0
+      ],
+      "label": "Gold 700"
+    },
+    "gold.900": {
+      "hex": "#5E4200",
+      "rgb": [
+        94,
+        66,
+        0
+      ],
+      "label": "Gold 900"
+    },
+    "purple.50": {
+      "hex": "#F9F5F8",
+      "rgb": [
+        249,
+        245,
+        248
+      ],
+      "label": "Purple 50"
+    },
+    "purple.100": {
+      "hex": "#EBDFE9",
+      "rgb": [
+        235,
+        223,
+        233
+      ],
+      "label": "Purple 100"
+    },
+    "purple.300": {
+      "hex": "#D1B1CC",
+      "rgb": [
+        209,
+        177,
+        204
+      ],
+      "label": "Purple 300"
+    },
+    "purple.500": {
+      "hex": "#B168A8",
+      "rgb": [
+        177,
+        104,
+        168
+      ],
+      "label": "Purple 500"
+    },
+    "purple.600": {
+      "hex": "#814A7A",
+      "rgb": [
+        129,
+        74,
+        122
+      ],
+      "label": "Purple 600"
+    },
+    "purple.700": {
+      "hex": "#663960",
+      "rgb": [
+        102,
+        57,
+        96
+      ],
+      "label": "Purple 700"
+    },
+    "purple.900": {
+      "hex": "#41233D",
+      "rgb": [
+        65,
+        35,
+        61
+      ],
+      "label": "Purple 900"
+    },
+    "coral.50": {
+      "hex": "#FDF5F6",
+      "rgb": [
+        253,
+        245,
+        246
+      ],
+      "label": "Coral 50"
+    },
+    "coral.100": {
+      "hex": "#F8E0E2",
+      "rgb": [
+        248,
+        224,
+        226
+      ],
+      "label": "Coral 100"
+    },
+    "coral.300": {
+      "hex": "#F0B2B7",
+      "rgb": [
+        240,
+        178,
+        183
+      ],
+      "label": "Coral 300"
+    },
+    "coral.500": {
+      "hex": "#E86B79",
+      "rgb": [
+        232,
+        107,
+        121
+      ],
+      "label": "Coral 500"
+    },
+    "coral.600": {
+      "hex": "#AA4D57",
+      "rgb": [
+        170,
+        77,
+        87
+      ],
+      "label": "Coral 600"
+    },
+    "coral.700": {
+      "hex": "#873B44",
+      "rgb": [
+        135,
+        59,
+        68
+      ],
+      "label": "Coral 700"
+    },
+    "coral.900": {
+      "hex": "#58242A",
+      "rgb": [
+        88,
+        36,
+        42
+      ],
+      "label": "Coral 900"
+    }
+  },
+  "groups": {
+    "neutrals": [
+      {
+        "token": "neutral.white",
+        "label": "White"
+      },
+      {
+        "token": "neutral.100",
+        "label": "Panel"
+      },
+      {
+        "token": "neutral.300",
+        "label": "Divider"
+      },
+      {
+        "token": "neutral.500",
+        "label": "Muted mark"
+      },
+      {
+        "token": "neutral.700",
+        "label": "Secondary text"
+      },
+      {
+        "token": "neutral.900",
+        "label": "Ink"
+      },
+      {
+        "token": "neutral.black",
+        "label": "Black for filled labels"
+      }
+    ],
+    "near_neutrals": [
+      {
+        "token": "near_neutral.warm",
+        "label": "Warm"
+      },
+      {
+        "token": "near_neutral.cool",
+        "label": "Cool"
+      }
+    ],
+    "accent_1": {
+      "token": "blue.500",
+      "family": "blue",
+      "label": "Blue"
+    },
+    "accent_2": {
+      "token": "red.500",
+      "family": "red",
+      "label": "Red"
+    },
+    "extended": [
+      {
+        "order": 1,
+        "token": "yellow_green.500",
+        "family": "yellow_green",
+        "label": "Yellow green"
+      },
+      {
+        "order": 2,
+        "token": "gold.500",
+        "family": "gold",
+        "label": "Gold"
+      },
+      {
+        "order": 3,
+        "token": "purple.500",
+        "family": "purple",
+        "label": "Purple"
+      },
+      {
+        "order": 4,
+        "token": "coral.500",
+        "family": "coral",
+        "label": "Coral"
+      }
+    ]
+  },
+  "families": {
+    "blue": {
+      "label": "Blue",
+      "base_content_linear_rgb": {
+        "color": 0.5048503645060844,
+        "white": 0.028426039504420793,
+        "black": 0.46672359598949476
+      },
+      "full_color_linear_rgb": [
+        0.0,
+        0.3499110019633691,
+        1.0
+      ],
+      "base": "blue.500",
+      "tones": [
+        "blue.50",
+        "blue.100",
+        "blue.300",
+        "blue.500",
+        "blue.600",
+        "blue.700",
+        "blue.900"
+      ],
+      "tone_construction": {
+        "50": {
+          "target_content": {
+            "color": 0.05048503645060845,
+            "white": 0.9028426039504421,
+            "black": 0.04667235959894948
+          },
+          "realized_content_after_8bit": {
+            "color": 0.05131217885813655,
+            "white": 0.9046611743911496,
+            "black": 0.04402664675071388
+          }
+        },
+        "100": {
+          "target_content": {
+            "color": 0.15145510935182532,
+            "white": 0.7085278118513262,
+            "black": 0.1400170787968484
+          },
+          "realized_content_after_8bit": {
+            "color": 0.15478143356241558,
+            "white": 0.7083757798916868,
+            "black": 0.13684278654589765
+          }
+        },
+        "300": {
+          "target_content": {
+            "color": 0.3281527369289549,
+            "white": 0.3684769256778735,
+            "black": 0.3033703373931716
+          },
+          "realized_content_after_8bit": {
+            "color": 0.3276191656931504,
+            "white": 0.3662525955988395,
+            "black": 0.3061282387080101
+          }
+        },
+        "500": {
+          "target_content": {
+            "color": 0.5048503645060844,
+            "white": 0.028426039504420793,
+            "black": 0.46672359598949476
+          },
+          "realized_content_after_8bit": {
+            "color": 0.5048503645060844,
+            "white": 0.028426039504420793,
+            "black": 0.46672359598949476
+          }
+        },
+        "600": {
+          "target_content": {
+            "color": 0.2524251822530422,
+            "white": 0.014213019752210397,
+            "black": 0.7333617979947473
+          },
+          "realized_content_after_8bit": {
+            "color": 0.25191176120676995,
+            "white": 0.014443843596092545,
+            "black": 0.7336443951971375
+          }
+        },
+        "700": {
+          "target_content": {
+            "color": 0.15145510935182532,
+            "white": 0.008527811851326238,
+            "black": 0.8400170787968484
+          },
+          "realized_content_after_8bit": {
+            "color": 0.1503927094428111,
+            "white": 0.008568125618069307,
+            "black": 0.8410391649391196
+          }
+        },
+        "900": {
+          "target_content": {
+            "color": 0.06058204374073013,
+            "white": 0.003411124740530495,
+            "black": 0.9360068315187394
+          },
+          "realized_content_after_8bit": {
+            "color": 0.06145673092900661,
+            "white": 0.003346535763899161,
+            "black": 0.9351967333070942
+          }
+        }
+      }
+    },
+    "red": {
+      "label": "Red",
+      "base_content_linear_rgb": {
+        "color": 0.7468224216280027,
+        "white": 0.013702083047289686,
+        "black": 0.23947549532470758
+      },
+      "full_color_linear_rgb": [
+        1.0,
+        0.05460226181514482,
+        0.0
+      ],
+      "base": "red.500",
+      "tones": [
+        "red.50",
+        "red.100",
+        "red.300",
+        "red.500",
+        "red.600",
+        "red.700",
+        "red.900"
+      ],
+      "tone_construction": {
+        "50": {
+          "target_content": {
+            "color": 0.07468224216280027,
+            "white": 0.901370208304729,
+            "black": 0.02394754953247076
+          },
+          "realized_content_after_8bit": {
+            "color": 0.06878411600726297,
+            "white": 0.9046611743911496,
+            "black": 0.026554709601587456
+          }
+        },
+        "100": {
+          "target_content": {
+            "color": 0.22404672648840082,
+            "white": 0.7041106249141869,
+            "black": 0.07184264859741227
+          },
+          "realized_content_after_8bit": {
+            "color": 0.2290089664424506,
+            "white": 0.7011018919329731,
+            "black": 0.06988914162457627
+          }
+        },
+        "300": {
+          "target_content": {
+            "color": 0.4854345740582018,
+            "white": 0.3589063539807383,
+            "black": 0.15565907196105994
+          },
+          "realized_content_after_8bit": {
+            "color": 0.48556645172634855,
+            "white": 0.3613067797835095,
+            "black": 0.15312676849014195
+          }
+        },
+        "500": {
+          "target_content": {
+            "color": 0.7468224216280027,
+            "white": 0.013702083047289686,
+            "black": 0.23947549532470758
+          },
+          "realized_content_after_8bit": {
+            "color": 0.7468224216280027,
+            "white": 0.013702083047289686,
+            "black": 0.23947549532470758
+          }
+        },
+        "600": {
+          "target_content": {
+            "color": 0.37341121081400136,
+            "white": 0.006851041523644843,
+            "black": 0.6197377476623538
+          },
+          "realized_content_after_8bit": {
+            "color": 0.37433060124526474,
+            "white": 0.006995410187265387,
+            "black": 0.6186739885674699
+          }
+        },
+        "700": {
+          "target_content": {
+            "color": 0.22404672648840082,
+            "white": 0.004110624914186906,
+            "black": 0.7718426485974123
+          },
+          "realized_content_after_8bit": {
+            "color": 0.22294115649160207,
+            "white": 0.004024717018496307,
+            "black": 0.7730341264899017
+          }
+        },
+        "900": {
+          "target_content": {
+            "color": 0.08961869059536032,
+            "white": 0.0016442499656747623,
+            "black": 0.9087370594389649
+          },
+          "realized_content_after_8bit": {
+            "color": 0.0893240762656635,
+            "white": 0.0015176349177441874,
+            "black": 0.9091582888165923
+          }
+        }
+      }
+    },
+    "yellow_green": {
+      "label": "Yellow green",
+      "base_content_linear_rgb": {
+        "color": 0.41888974976521187,
+        "white": 0.03189603307301153,
+        "black": 0.5492142171617765
+      },
+      "full_color_linear_rgb": [
+        0.651940710294159,
+        1.0000000000000002,
+        0.0
+      ],
+      "base": "yellow_green.500",
+      "tones": [
+        "yellow_green.50",
+        "yellow_green.100",
+        "yellow_green.300",
+        "yellow_green.500",
+        "yellow_green.600",
+        "yellow_green.700",
+        "yellow_green.900"
+      ],
+      "tone_construction": {
+        "50": {
+          "target_content": {
+            "color": 0.04188897497652119,
+            "white": 0.9031896033073011,
+            "black": 0.05492142171617766
+          },
+          "realized_content_after_8bit": {
+            "color": 0.0426453623420503,
+            "white": 0.9046611743911496,
+            "black": 0.052693463266800133
+          }
+        },
+        "100": {
+          "target_content": {
+            "color": 0.12566692492956355,
+            "white": 0.7095688099219034,
+            "black": 0.16476426514853296
+          },
+          "realized_content_after_8bit": {
+            "color": 0.13042323184905324,
+            "white": 0.7083757798916868,
+            "black": 0.16120098825926
+          }
+        },
+        "300": {
+          "target_content": {
+            "color": 0.2722783373473877,
+            "white": 0.3707324214974575,
+            "black": 0.3569892411551548
+          },
+          "realized_content_after_8bit": {
+            "color": 0.273242001496433,
+            "white": 0.3712376804741491,
+            "black": 0.35552031802941786
+          }
+        },
+        "500": {
+          "target_content": {
+            "color": 0.41888974976521187,
+            "white": 0.03189603307301153,
+            "black": 0.5492142171617765
+          },
+          "realized_content_after_8bit": {
+            "color": 0.4188897497652119,
+            "white": 0.03189603307301153,
+            "black": 0.5492142171617765
+          }
+        },
+        "600": {
+          "target_content": {
+            "color": 0.20944487488260594,
+            "white": 0.015948016536505766,
+            "black": 0.7746071085808883
+          },
+          "realized_content_after_8bit": {
+            "color": 0.21096958014458872,
+            "white": 0.01599629336550963,
+            "black": 0.7730341264899017
+          }
+        },
+        "700": {
+          "target_content": {
+            "color": 0.12566692492956355,
+            "white": 0.009568809921903459,
+            "black": 0.8647642651485329
+          },
+          "realized_content_after_8bit": {
+            "color": 0.12591211233496782,
+            "white": 0.009721217320237847,
+            "black": 0.8643666703447943
+          }
+        },
+        "900": {
+          "target_content": {
+            "color": 0.05026676997182542,
+            "white": 0.003827523968761384,
+            "black": 0.9459057060594132
+          },
+          "realized_content_after_8bit": {
+            "color": 0.05080376911839493,
+            "white": 0.003676507324047436,
+            "black": 0.9455197235575576
+          }
+        }
+      }
+    },
+    "gold": {
+      "label": "Gold",
+      "base_content_linear_rgb": {
+        "color": 0.938685728457888,
+        "white": 0.0,
+        "black": 0.061314271542112
+      },
+      "full_color_linear_rgb": [
+        1.0,
+        0.4862234604655338,
+        0.0
+      ],
+      "base": "gold.500",
+      "tones": [
+        "gold.50",
+        "gold.100",
+        "gold.300",
+        "gold.500",
+        "gold.600",
+        "gold.700",
+        "gold.900"
+      ],
+      "tone_construction": {
+        "50": {
+          "target_content": {
+            "color": 0.09386857284578881,
+            "white": 0.9,
+            "black": 0.0061314271542112
+          },
+          "realized_content_after_8bit": {
+            "color": 0.09483274373956341,
+            "white": 0.8962693533742664,
+            "black": 0.008897902886170206
+          }
+        },
+        "100": {
+          "target_content": {
+            "color": 0.2816057185373664,
+            "white": 0.7,
+            "black": 0.0183942814626336
+          },
+          "realized_content_after_8bit": {
+            "color": 0.281148658400144,
+            "white": 0.7011018919329731,
+            "black": 0.017749449666882855
+          }
+        },
+        "300": {
+          "target_content": {
+            "color": 0.6101457234976272,
+            "white": 0.35,
+            "black": 0.0398542765023728
+          },
+          "realized_content_after_8bit": {
+            "color": 0.6044407537488468,
+            "white": 0.35153259950043936,
+            "black": 0.04402664675071388
+          }
+        },
+        "500": {
+          "target_content": {
+            "color": 0.938685728457888,
+            "white": 0.0,
+            "black": 0.061314271542112
+          },
+          "realized_content_after_8bit": {
+            "color": 0.938685728457888,
+            "white": 0.0,
+            "black": 0.061314271542112
+          }
+        },
+        "600": {
+          "target_content": {
+            "color": 0.469342864228944,
+            "white": 0.0,
+            "black": 0.530657135771056
+          },
+          "realized_content_after_8bit": {
+            "color": 0.467783796112159,
+            "white": 0.0,
+            "black": 0.5322162038878411
+          }
+        },
+        "700": {
+          "target_content": {
+            "color": 0.2816057185373664,
+            "white": 0.0,
+            "black": 0.7183942814626335
+          },
+          "realized_content_after_8bit": {
+            "color": 0.2831487404299921,
+            "white": 0.0,
+            "black": 0.7168512595700078
+          }
+        },
+        "900": {
+          "target_content": {
+            "color": 0.11264228741494656,
+            "white": 0.0,
+            "black": 0.8873577125850535
+          },
+          "realized_content_after_8bit": {
+            "color": 0.1119324278369056,
+            "white": 0.0,
+            "black": 0.8880675721630944
+          }
+        }
+      }
+    },
+    "purple": {
+      "label": "Purple",
+      "base_content_linear_rgb": {
+        "color": 0.3012255588084669,
+        "white": 0.13843161503245183,
+        "black": 0.5603428261590813
+      },
+      "full_color_linear_rgb": [
+        1.0000000000000002,
+        0.0,
+        0.8403698003535949
+      ],
+      "base": "purple.500",
+      "tones": [
+        "purple.50",
+        "purple.100",
+        "purple.300",
+        "purple.500",
+        "purple.600",
+        "purple.700",
+        "purple.900"
+      ],
+      "tone_construction": {
+        "50": {
+          "target_content": {
+            "color": 0.030122555880846693,
+            "white": 0.9138431615032452,
+            "black": 0.05603428261590813
+          },
+          "realized_content_after_8bit": {
+            "color": 0.034207884939780664,
+            "white": 0.9130986517934192,
+            "black": 0.052693463266800133
+          }
+        },
+        "100": {
+          "target_content": {
+            "color": 0.09036766764254008,
+            "white": 0.7415294845097355,
+            "black": 0.16810284784772436
+          },
+          "realized_content_after_8bit": {
+            "color": 0.0928594680019238,
+            "white": 0.7379104087727308,
+            "black": 0.16923012322534536
+          }
+        },
+        "300": {
+          "target_content": {
+            "color": 0.19579661322550349,
+            "white": 0.4399805497710937,
+            "black": 0.36422283700340286
+          },
+          "realized_content_after_8bit": {
+            "color": 0.19793970015311385,
+            "white": 0.4396571738409188,
+            "black": 0.36240312600596736
+          }
+        },
+        "500": {
+          "target_content": {
+            "color": 0.3012255588084669,
+            "white": 0.13843161503245183,
+            "black": 0.5603428261590813
+          },
+          "realized_content_after_8bit": {
+            "color": 0.30122555880846696,
+            "white": 0.13843161503245183,
+            "black": 0.5603428261590813
+          }
+        },
+        "600": {
+          "target_content": {
+            "color": 0.15061277940423345,
+            "white": 0.06921580751622591,
+            "black": 0.7801714130795406
+          },
+          "realized_content_after_8bit": {
+            "color": 0.15104802988486904,
+            "white": 0.06847816984440017,
+            "black": 0.7804738002707308
+          }
+        },
+        "700": {
+          "target_content": {
+            "color": 0.09036766764254008,
+            "white": 0.041529484509735544,
+            "black": 0.8681028478477243
+          },
+          "realized_content_after_8bit": {
+            "color": 0.09195312464696478,
+            "white": 0.04091519690685319,
+            "black": 0.867131678446182
+          }
+        },
+        "900": {
+          "target_content": {
+            "color": 0.03614706705701603,
+            "white": 0.016611793803894218,
+            "black": 0.9472411391390898
+          },
+          "realized_content_after_8bit": {
+            "color": 0.03605327127029286,
+            "white": 0.016807375752887384,
+            "black": 0.9471393529768197
+          }
+        }
+      }
+    },
+    "coral": {
+      "label": "Coral",
+      "base_content_linear_rgb": {
+        "color": 0.6599249911716566,
+        "white": 0.14702726649759498,
+        "black": 0.1930477423307484
+      },
+      "full_color_linear_rgb": [
+        1.0,
+        0.0,
+        0.06693854124961598
+      ],
+      "base": "coral.500",
+      "tones": [
+        "coral.50",
+        "coral.100",
+        "coral.300",
+        "coral.500",
+        "coral.600",
+        "coral.700",
+        "coral.900"
+      ],
+      "tone_construction": {
+        "50": {
+          "target_content": {
+            "color": 0.06599249911716566,
+            "white": 0.9147027266497595,
+            "black": 0.01930477423307484
+          },
+          "realized_content_after_8bit": {
+            "color": 0.06915189853969794,
+            "white": 0.9130986517934192,
+            "black": 0.017749449666882855
+          }
+        },
+        "100": {
+          "target_content": {
+            "color": 0.19797749735149697,
+            "white": 0.7441081799492785,
+            "black": 0.057914322699224516
+          },
+          "realized_content_after_8bit": {
+            "color": 0.19328151891750056,
+            "white": 0.7454042095403874,
+            "black": 0.061314271542112
+          }
+        },
+        "300": {
+          "target_content": {
+            "color": 0.4289512442615768,
+            "white": 0.44556772322343674,
+            "black": 0.12548103251498646
+          },
+          "realized_content_after_8bit": {
+            "color": 0.4261659246825693,
+            "white": 0.44520119451622786,
+            "black": 0.12863288080120283
+          }
+        },
+        "500": {
+          "target_content": {
+            "color": 0.6599249911716566,
+            "white": 0.14702726649759498,
+            "black": 0.1930477423307484
+          },
+          "realized_content_after_8bit": {
+            "color": 0.6599249911716566,
+            "white": 0.14702726649759498,
+            "black": 0.1930477423307484
+          }
+        },
+        "600": {
+          "target_content": {
+            "color": 0.3299624955858283,
+            "white": 0.07351363324879749,
+            "black": 0.5965238711653742
+          },
+          "realized_content_after_8bit": {
+            "color": 0.3277642114520461,
+            "white": 0.07421356838014963,
+            "black": 0.5980222201678043
+          }
+        },
+        "700": {
+          "target_content": {
+            "color": 0.19797749735149697,
+            "white": 0.04410817994927849,
+            "black": 0.7579143226992244
+          },
+          "realized_content_after_8bit": {
+            "color": 0.1985460932085814,
+            "white": 0.043735029256973465,
+            "black": 0.7577188775344451
+          }
+        },
+        "900": {
+          "target_content": {
+            "color": 0.07919099894059879,
+            "white": 0.017643271979711397,
+            "black": 0.9031657290796898
+          },
+          "realized_content_after_8bit": {
+            "color": 0.07994539265347839,
+            "white": 0.017641954488384078,
+            "black": 0.9024126528581375
+          }
+        }
+      }
+    }
+  },
+  "family_order": [
+    "blue",
+    "red",
+    "yellow_green",
+    "gold",
+    "purple",
+    "coral"
+  ],
+  "tone_levels": [
+    50,
+    100,
+    300,
+    500,
+    600,
+    700,
+    900
+  ],
+  "tone_roles": {
+    "50": "Subtle background",
+    "100": "Pale fill",
+    "300": "Medium fill",
+    "500": "Base fill / emphasis",
+    "600": "Lines on white",
+    "700": "Small colored text on white",
+    "900": "Small colored text on Warm or Cool"
+  },
+  "roles": {
+    "background": "neutral.white",
+    "plot_background": "neutral.white",
+    "text": "neutral.900",
+    "secondary_text": "neutral.700",
+    "axes": "neutral.900",
+    "panel": "neutral.100",
+    "decorative_divider": "neutral.300",
+    "primary_accent": "blue.500",
+    "secondary_accent": "red.500",
+    "control": "neutral.900"
+  },
+  "series": {
+    "base": [
+      "blue.500",
+      "red.500",
+      "yellow_green.500",
+      "gold.500",
+      "purple.500",
+      "coral.500"
+    ],
+    "lines_on_white": [
+      "blue.600",
+      "red.600",
+      "yellow_green.600",
+      "gold.600",
+      "purple.600",
+      "coral.600"
+    ],
+    "markers": [
+      "o",
+      "s",
+      "^",
+      "D",
+      "v",
+      "P"
+    ],
+    "linestyles": [
+      "-",
+      "--",
+      "-.",
+      ":",
+      "--",
+      "-."
+    ],
+    "order_note": "Assign new categories in the listed order and preserve existing category meanings. This order is not a historical hue sequence or a continuous data scale."
+  },
+  "text_on_base_fill": {
+    "blue.500": {
+      "text_token": "neutral.black",
+      "contrast": 4.82436489269106
+    },
+    "red.500": {
+      "text_token": "neutral.black",
+      "contrast": 5.032821876032325
+    },
+    "yellow_green.500": {
+      "text_token": "neutral.black",
+      "contrast": 8.790903768900533
+    },
+    "gold.500": {
+      "text_token": "neutral.black",
+      "contrast": 11.519794992975449
+    },
+    "purple.500": {
+      "text_token": "neutral.black",
+      "contrast": 5.4149787824663775
+    },
+    "coral.500": {
+      "text_token": "neutral.black",
+      "contrast": 6.8103342494689585
+    }
+  },
+  "usage_rules": [
+    "Use the exact HEX tokens. Do not reconstruct them from color names, approximate parameters, or platform-generated tints.",
+    "Use 500 for base fills and emphasis. Yellow green and Gold 500 do not meet 3:1 against white; use 600 for meaningful lines/boundaries or add a contrasting outline.",
+    "Use 700 for small colored text on white and 900 on Warm/Cool. Prefer neutral Ink for body text. Text inside a 500 fill uses text_on_base_fill.",
+    "Use Black (#000000) for small text inside every 500 fill. White and Ink (#202020) do not meet 4.5:1 on Blue, Red or Purple 500.",
+    "Use markers, line styles, labels or patterns in addition to color. Blue/Purple and Yellow green/Gold remain close in the protan model, Yellow green/Coral are closest in deutan, and Blue/Red approach in grayscale. Six-way discrimination is not guaranteed.",
+    "Ostwald tone construction and accessibility are separate design criteria. Do not describe this palette as certified color-universal or globally WCAG-compliant.",
+    "These tone indices are role labels, not percentages or a perceptually uniform data scale. Do not use the six-family order as a continuous rainbow map.",
+    "Use white data backgrounds. Recheck altered backgrounds, opacity, thin strokes, printing and projection at the intended size.",
+    "Respect explicit user instructions, supplied templates and established scientific encodings."
+  ],
+  "design_intent": {
+    "inspiration": "Color contrasts associated with kimono patterns and coordinated accents; no historical color standard or exact textile color match is asserted.",
+    "hierarchy": "For decorative slide layouts, use a broad neutral ground, one main color and a small accent. Keep plotting areas white and data color meanings stable.",
+    "decorative_pairs": [
+      [
+        "blue.500",
+        "red.500"
+      ],
+      [
+        "purple.500",
+        "yellow_green.500"
+      ],
+      [
+        "blue.500",
+        "gold.500"
+      ]
+    ],
+    "pair_note": "Suggested aesthetic combinations, not accessibility certification or fixed traditional rules."
+  },
+  "sources": [
+    {
+      "id": "palette_design",
+      "title": "Kimono Vivid palette design",
+      "scope": "Original digital palette selection and adjustment inspired by kimono color relationships. Individual HEX values are not claimed to be globally unique or measured traditional textile colors."
+    },
+    {
+      "id": "kimono_context",
+      "title": "Agency for Cultural Affairs, Kosode with snow-covered tachibana design on a red ground",
+      "url": "https://online.bunka.go.jp/heritages/detail/135847",
+      "scope": "Historical coexistence of red, blue, purple, yellow and yellow-green color families in a kosode. No measured HEX match is claimed."
+    },
+    {
+      "id": "kimono_coordination",
+      "title": "Chiso, Kimono coordination, 2025-05-08",
+      "url": "https://www.chiso.co.jp/honten/news/shop/25050701/",
+      "scope": "Design context for broad ground colors, coordinated secondary colors and small accents. The palette's digital layout examples are design suggestions, not traditional rules."
+    },
+    {
+      "id": "ostwald_rgb",
+      "title": "Koenderink et al. (2015), Hue Contrast and the Sense of Space, Appendix B",
+      "url": "https://journals.sagepub.com/doi/10.1068/i0701",
+      "scope": "RGB decomposition into full-color, white and black components. Linear sRGB is this implementation's choice."
+    },
+    {
+      "id": "ostwald_definition",
+      "title": "Illuminating Engineering Society, Ostwald color system",
+      "url": "https://ies.org/definitions/ostwald-color-system/",
+      "scope": "Full-color / white / black organization and hue triangles."
+    },
+    {
+      "id": "machado",
+      "title": "Machado, Oliveira and Fernandes (2009)",
+      "url": "https://www.inf.ufrgs.br/~oliveira/pubs_files/CVD_Simulation/CVD_Simulation.html",
+      "scope": "CVD simulation, severity 1.0."
+    },
+    {
+      "id": "oklab",
+      "title": "Bjorn Ottosson, A perceptual color space for image processing",
+      "url": "https://bottosson.github.io/posts/oklab/",
+      "scope": "Oklab distances used for assessment, not for constructing colors."
+    },
+    {
+      "id": "text_contrast",
+      "title": "W3C, Understanding Contrast (Minimum)",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html",
+      "scope": "Normal-text 4.5:1 contrast reference."
+    },
+    {
+      "id": "nontext_contrast",
+      "title": "W3C, Understanding Non-text Contrast",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast.html",
+      "scope": "Meaningful graphical boundary 3:1 adjacent-color reference."
+    },
+    {
+      "id": "use_of_color",
+      "title": "W3C, Understanding Use of Color",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/use-of-color.html",
+      "scope": "Noncolor cues."
+    }
+  ],
+  "audit_file": "accessibility.json"
+}

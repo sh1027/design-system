@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!-- kimono-vivid 1.0.0; generated color scheme, not a complete theme. -->
+<a:clrScheme xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" name="Kimono Vivid">
+  <a:dk1><a:srgbClr val="202020"/></a:dk1>
+  <a:lt1><a:srgbClr val="FFFFFF"/></a:lt1>
+  <a:dk2><a:srgbClr val="666666"/></a:dk2>
+  <a:lt2><a:srgbClr val="F4F1E9"/></a:lt2>
+  <a:accent1><a:srgbClr val="2F7DC1"/></a:accent1>
+  <a:accent2><a:srgbClr val="E2421F"/></a:accent2>
+  <a:accent3><a:srgbClr val="96B332"/></a:accent3>
+  <a:accent4><a:srgbClr val="F8B400"/></a:accent4>
+  <a:accent5><a:srgbClr val="B168A8"/></a:accent5>
+  <a:accent6><a:srgbClr val="E86B79"/></a:accent6>
+  <a:hlink><a:srgbClr val="17466F"/></a:hlink>
+  <a:folHlink><a:srgbClr val="663960"/></a:folHlink>
+</a:clrScheme>

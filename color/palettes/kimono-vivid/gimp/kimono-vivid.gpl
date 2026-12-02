@@ -1,0 +1,55 @@
+GIMP Palette
+Name: Kimono Vivid 1.0.0
+Columns: 6
+# Exact sRGB colors from kimono-vivid.json
+255 255 255	neutral.white
+238 238 238	neutral.100
+203 203 203	neutral.300
+144 144 144	neutral.500
+102 102 102	neutral.700
+ 32  32  32	neutral.900
+  0   0   0	neutral.black
+244 241 233	near_neutral.warm
+230 236 238	near_neutral.cool
+ 47 125 193	blue.500
+226  66  31	red.500
+150 179  50	yellow_green.500
+248 180   0	gold.500
+177 104 168	purple.500
+232 107 121	coral.500
+244 246 250	blue.50
+219 226 239	blue.100
+163 185 217	blue.300
+ 32  90 141	blue.600
+ 23  70 111	blue.700
+ 11  43  72	blue.900
+252 244 244	red.50
+247 220 218	red.100
+237 167 162	red.300
+166  46  20	red.600
+131  34  13	red.700
+ 85  19   5	red.900
+247 249 244	yellow_green.50
+230 236 219	yellow_green.100
+195 210 164	yellow_green.300
+109 131  34	yellow_green.600
+ 85 103  25	yellow_green.700
+ 54  66  12	yellow_green.900
+254 249 243	gold.50
+253 236 218	gold.100
+250 210 160	gold.300
+182 131   0	gold.600
+145 103   0	gold.700
+ 94  66   0	gold.900
+249 245 248	purple.50
+235 223 233	purple.100
+209 177 204	purple.300
+129  74 122	purple.600
+102  57  96	purple.700
+ 65  35  61	purple.900
+253 245 246	coral.50
+248 224 226	coral.100
+240 178 183	coral.300
+170  77  87	coral.600
+135  59  68	coral.700
+ 88  36  42	coral.900

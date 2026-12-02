@@ -35,10 +35,11 @@ class InstallTests(unittest.TestCase):
         for skill in (self.home / ".claude/skills/visual-design", self.home / ".agents/skills/visual-design"):
             self.assertTrue((skill / "SKILL.md").is_file())
             registry = json.loads((skill / "references/design-system.json").read_text())
-            entry = registry["palettes"][registry["default_palette"]]
-            definition = skill / "references" / entry["definition"]
-            self.assertEqual(definition.read_bytes(), (ROOT / entry["definition"]).read_bytes())
-            self.assertTrue((skill / "references" / entry["guidelines"]).is_file())
+            self.assertEqual(registry, json.loads((ROOT / "design-system.json").read_text()))
+            for entry in registry["palettes"].values():
+                for key in ("definition", "guidelines", "preview"):
+                    installed = skill / "references" / entry[key]
+                    self.assertEqual(installed.read_bytes(), (ROOT / entry[key]).read_bytes())
         result = self.run_install(*args)
         self.assertEqual(result.returncode, 0, result.stderr)
         self.assertEqual(instructions.read_bytes(), first)

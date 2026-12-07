@@ -6,3 +6,10 @@ __pycache__/
 .env.*
 .DS_Store
 Thumbs.db
+
+# Versioned files at each palette root.
+/color/palettes/*/*
+!/color/palettes/*/palette.json
+!/color/palettes/*/README.md
+!/color/palettes/*/swatches.svg
+!/color/palettes/*/swatches_full.svg

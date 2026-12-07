@@ -1,35 +1,35 @@
 /**
- * wa-academic @@VERSION@@
- * Generated from ../wa-academic.json, platform_themes.google_slides.
+ * @@NAME@@ @@VERSION@@
+ * Generated from ../palette.json.
  * Applies the 12 theme colors to every master in the current presentation.
  *
  * @OnlyCurrentDoc
  */
 
-const WA_ACADEMIC_THEME_ = Object.freeze({
+const @@CONSTANT@@ = Object.freeze({
 @@THEME_ROWS@@
 });
 
 /**
  * Run this function from the presentation's bound Apps Script project.
- * Theme-linked content follows the new colors. Explicit RGB fills do not.
+ * Theme-linked content follows the new colors. Explicit RGB fills retain their values.
  *
  * @return {number} Number of masters updated.
  */
-function applyWaAcademicTheme() {
+function @@FUNCTION@@() {
   const presentation = SlidesApp.getActivePresentation();
   if (presentation === null) {
     throw new Error("Open this script from Google Slides: Extensions > Apps Script.");
   }
 
   // Resolve every enum and validate every color before writing any theme values.
-  const entries = Object.entries(WA_ACADEMIC_THEME_).map(([name, hex]) => {
+  const entries = Object.entries(@@CONSTANT@@).map(([name, hex]) => {
     const type = SlidesApp.ThemeColorType[name];
     if (type === undefined || type === null) {
       throw new Error("Unsupported theme color type: " + name);
     }
     if (!/^#[0-9A-F]{6}$/.test(hex)) {
-      throw new Error("Invalid wa-academic HEX color: " + name);
+      throw new Error("Invalid @@NAME@@ HEX color: " + name);
     }
     return {type: type, hex: hex};
   });
@@ -45,6 +45,6 @@ function applyWaAcademicTheme() {
     });
   });
 
-  Logger.log("wa-academic @@VERSION@@: updated %s master(s).", masters.length);
+  Logger.log("@@NAME@@ @@VERSION@@: updated %s master(s).", masters.length);
   return masters.length;
 }

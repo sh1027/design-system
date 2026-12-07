@@ -527,7 +527,7 @@
       {
         "token": "neutral.300",
         "label": "Divider",
-        "role": "Decorative dividers only"
+        "role": "Decorative dividers"
       },
       {
         "token": "neutral.500",
@@ -793,7 +793,7 @@
       ":",
       "-"
     ],
-    "notes": "This order is stable, not a guarantee of eight-way discrimination. Keep category assignments fixed. Prefer 3 chromatic series or 3 plus Ink when suitable; use markers, line styles or direct labels as well as color."
+    "notes": "The default series defines category order. Compact presets provide three-color and four-with-control compositions; marker and line-style arrays follow category positions."
   },
   "platform_themes": {
     "office": {
@@ -828,20 +828,41 @@
       "orange.500",
       "magenta.500"
     ],
-    "notes": "Six chromatic accent slots hold Blue, Red, Gold, Teal, Violet, Green. Orange and Magenta remain available by explicit token/HEX. Platform-generated tints are not the canonical tone levels."
+    "notes": "The six accent slots contain Blue, Red, Gold, Teal, Violet and Green. Orange and Magenta are available through their tokens. The JSON defines the exact values for each tone."
   },
-  "usage_rules": [
-    "Use exact canonical sRGB HEX values; do not regenerate from names or approximate LCH.",
-    "Respect explicit user instructions, supplied templates and established scientific encodings.",
-    "Use white for data plot regions and Ink for body text and axes.",
-    "Use 500 for colored marks on white. All eight bases exceed 3:1 against white; that does not guarantee pairwise separation or WCAG compliance of a complete figure.",
-    "Use 700 for small colored text on white. Use Ink, Secondary text, or a 900 tone on warm/cool near-neutral backgrounds.",
-    "Use 50/100/300 for fills; add readable text and a sufficiently contrasting outline when the boundary carries information.",
-    "Do not communicate categories, status or values by color alone. Add markers, line styles, labels or patterns.",
-    "Do not treat the categorical order or the six tone steps as a perceptually uniform continuous color map.",
-    "Avoid arbitrary new colors and preserve meaning-to-color assignments across a figure series or deck.",
-    "Assess the actual background, size, adjacency and output medium. CVD simulations are model checks, not certification."
+  "usage_specification": "README.md",
+  "css_prefix": "wa",
+  "usage_notes": [
+    "White plot panels; Ink body text. Warm/Cool for surrounding surfaces.",
+    "500: categorical marks and emphasis. 700: small colored text on white; 900: on Warm/Cool.",
+    "50/100/300: supporting fills. Darker edges define pale boundaries.",
+    "Series are categorical; continuous data uses sequential or diverging scales.",
+    "Small text on base fills: Ink on Gold/Violet; White on the others."
   ],
-  "accessibility_audit": "accessibility.json",
-  "usage_specification": "WA-ACADEMIC.md"
+  "text_on_base_fill": {
+    "blue.500": {
+      "text_token": "neutral.white"
+    },
+    "red.500": {
+      "text_token": "neutral.white"
+    },
+    "gold.500": {
+      "text_token": "neutral.900"
+    },
+    "teal.500": {
+      "text_token": "neutral.white"
+    },
+    "violet.500": {
+      "text_token": "neutral.900"
+    },
+    "green.500": {
+      "text_token": "neutral.white"
+    },
+    "orange.500": {
+      "text_token": "neutral.white"
+    },
+    "magenta.500": {
+      "text_token": "neutral.white"
+    }
+  }
 }

@@ -13,7 +13,7 @@
     "model": "Ostwald RGB decomposition (Koenderink et al. 2015, Appendix B)",
     "working_space": "linear sRGB; explicitly chosen for this implementation",
     "formula": "w=min(RGB); k=1-max(RGB); c=max(RGB)-min(RGB); F=(RGB-w)/c; RGB=c*F+w*[1,1,1]+k*[0,0,0]",
-    "base_policy": "Keep the six approved base HEX values. Each family has its own full-color, white and black fractions in linear sRGB.",
+    "base_policy": "The six base HEX values define the starting colors. Each family has its own full-color, white and black fractions in linear sRGB.",
     "tone_construction": {
       "50": {
         "operation": {
@@ -65,9 +65,9 @@
         }
       }
     },
-    "hue_note": "Each base supplies a full-color direction in linear RGB. The same white/black mixing operations are applied to all families, while their c/w/k fractions remain family-specific. Holding F fixed across tones does not imply constant perceptual hue in Oklab or other spaces.",
+    "hue_note": "Each base supplies a full-color direction in linear RGB. Shared white/black mixing operations retain that direction across tones, while c/w/k fractions remain family-specific. Perceptual hue can vary across the resulting tones.",
     "quantization_note": "Base HEX values are preserved exactly. Derived tones are encoded and rounded to 8-bit sRGB; their target and realized c/w/k fractions are recorded separately for each family and level.",
-    "scope": "The Ostwald RGB model is used for tone construction. No historical color-atlas reconstruction, hue-number matching, equal perceptual spacing, equal luminance, aesthetic-harmony guarantee, or universal discrimination is claimed."
+    "scope": "Tone construction uses the Ostwald RGB decomposition in linear sRGB. Token values define discrete display colors; perceptual spacing and luminance depend on the family and tone."
   },
   "tokens": {
     "neutral.white": {
@@ -131,7 +131,7 @@
         0,
         0
       ],
-      "label": "Black for filled labels"
+      "label": "Black"
     },
     "near_neutral.warm": {
       "hex": "#F4F1E9",
@@ -558,7 +558,7 @@
       },
       {
         "token": "neutral.black",
-        "label": "Black for filled labels"
+        "label": "Black"
       }
     ],
     "near_neutrals": [
@@ -1335,7 +1335,7 @@
       "--",
       "-."
     ],
-    "order_note": "Assign new categories in the listed order and preserve existing category meanings. This order is not a historical hue sequence or a continuous data scale."
+    "order_note": "The listed order assigns new categories; related figures retain the same category meanings."
   },
   "text_on_base_fill": {
     "blue.500": {
@@ -1363,20 +1363,9 @@
       "contrast": 6.8103342494689585
     }
   },
-  "usage_rules": [
-    "Use the exact HEX tokens. Do not reconstruct them from color names, approximate parameters, or platform-generated tints.",
-    "Use 500 for base fills and emphasis. Yellow green and Gold 500 do not meet 3:1 against white; use 600 for meaningful lines/boundaries or add a contrasting outline.",
-    "Use 700 for small colored text on white and 900 on Warm/Cool. Prefer neutral Ink for body text. Text inside a 500 fill uses text_on_base_fill.",
-    "Use Black (#000000) for small text inside every 500 fill. White and Ink (#202020) do not meet 4.5:1 on Blue, Red or Purple 500.",
-    "Use markers, line styles, labels or patterns in addition to color. Blue/Purple and Yellow green/Gold remain close in the protan model, Yellow green/Coral are closest in deutan, and Blue/Red approach in grayscale. Six-way discrimination is not guaranteed.",
-    "Ostwald tone construction and accessibility are separate design criteria. Do not describe this palette as certified color-universal or globally WCAG-compliant.",
-    "These tone indices are role labels, not percentages or a perceptually uniform data scale. Do not use the six-family order as a continuous rainbow map.",
-    "Use white data backgrounds. Recheck altered backgrounds, opacity, thin strokes, printing and projection at the intended size.",
-    "Respect explicit user instructions, supplied templates and established scientific encodings."
-  ],
   "design_intent": {
-    "inspiration": "Color contrasts associated with kimono patterns and coordinated accents; no historical color standard or exact textile color match is asserted.",
-    "hierarchy": "For decorative slide layouts, use a broad neutral ground, one main color and a small accent. Keep plotting areas white and data color meanings stable.",
+    "inspiration": "Original digital colors inspired by contrasts in kimono patterns and coordinated accents.",
+    "hierarchy": "A broad neutral ground supports one main color and a smaller accent. White plotting areas provide a neutral ground for data.",
     "decorative_pairs": [
       [
         "blue.500",
@@ -1391,25 +1380,25 @@
         "gold.500"
       ]
     ],
-    "pair_note": "Suggested aesthetic combinations, not accessibility certification or fixed traditional rules."
+    "pair_note": "Suggested accent combinations for decorative layouts."
   },
   "sources": [
     {
       "id": "palette_design",
       "title": "Kimono Vivid palette design",
-      "scope": "Original digital palette selection and adjustment inspired by kimono color relationships. Individual HEX values are not claimed to be globally unique or measured traditional textile colors."
+      "scope": "Original digital palette selection and adjustment inspired by kimono color relationships."
     },
     {
       "id": "kimono_context",
       "title": "Agency for Cultural Affairs, Kosode with snow-covered tachibana design on a red ground",
       "url": "https://online.bunka.go.jp/heritages/detail/135847",
-      "scope": "Historical coexistence of red, blue, purple, yellow and yellow-green color families in a kosode. No measured HEX match is claimed."
+      "scope": "Historical examples of red, blue, purple, yellow and yellow-green color families in a kosode; cultural context for the palette."
     },
     {
       "id": "kimono_coordination",
       "title": "Chiso, Kimono coordination, 2025-05-08",
       "url": "https://www.chiso.co.jp/honten/news/shop/25050701/",
-      "scope": "Design context for broad ground colors, coordinated secondary colors and small accents. The palette's digital layout examples are design suggestions, not traditional rules."
+      "scope": "Design context for broad ground colors, coordinated secondary colors and small accents."
     },
     {
       "id": "ostwald_rgb",
@@ -1433,7 +1422,7 @@
       "id": "oklab",
       "title": "Bjorn Ottosson, A perceptual color space for image processing",
       "url": "https://bottosson.github.io/posts/oklab/",
-      "scope": "Oklab distances used for assessment, not for constructing colors."
+      "scope": "Oklab distances used for assessment of color relationships."
     },
     {
       "id": "text_contrast",
@@ -1454,5 +1443,30 @@
       "scope": "Noncolor cues."
     }
   ],
-  "audit_file": "accessibility.json"
+  "css_prefix": "kv",
+  "usage_specification": "README.md",
+  "usage_notes": [
+    "White/Warm ground, one main vivid color and a smaller accent.",
+    "500: fills and emphasis. lines_on_white (600): thin lines on white, especially Yellow green/Gold.",
+    "Ink: body text. 700: colored text on white; 900: on Warm/Cool.",
+    "Black text on 500 fills; white on darker 700/900 fills.",
+    "50/100/300: supporting fills. Markers and line styles distinguish overlapping series.",
+    "Series are categorical; continuous data uses sequential or diverging scales."
+  ],
+  "platform_themes": {
+    "office": {
+      "dk1": "neutral.900",
+      "lt1": "neutral.white",
+      "dk2": "neutral.700",
+      "lt2": "near_neutral.warm",
+      "accent1": "blue.500",
+      "accent2": "red.500",
+      "accent3": "yellow_green.500",
+      "accent4": "gold.500",
+      "accent5": "purple.500",
+      "accent6": "coral.500",
+      "hlink": "blue.700",
+      "folHlink": "purple.700"
+    }
+  }
 }

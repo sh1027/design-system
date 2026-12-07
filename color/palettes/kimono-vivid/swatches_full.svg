@@ -1,0 +1,184 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1048" height="876" viewBox="0 0 1048 876" role="img">
+<title>kimono-vivid 1.0.0 — full swatches</title>
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<g font-family="system-ui, sans-serif" fill="#202020">
+<text x="24" y="36" font-size="22">kimono-vivid · 1.0.0</text>
+<g transform="translate(0 64)">
+<text x="24" y="54" font-size="16" font-weight="600">Neutrals</text>
+<text x="168" y="16" font-size="14">White</text>
+<rect x="168" y="26" width="112" height="44" rx="6" fill="#FFFFFF" stroke="#CBCBCB" stroke-width="0.7" data-token="neutral.white"/>
+<text x="168" y="90" font-size="13">#FFFFFF</text>
+<text x="292" y="16" font-size="14">Panel</text>
+<rect x="292" y="26" width="112" height="44" rx="6" fill="#EEEEEE" stroke="#CBCBCB" stroke-width="0.7" data-token="neutral.100"/>
+<text x="292" y="90" font-size="13">#EEEEEE</text>
+<text x="416" y="16" font-size="14">Divider</text>
+<rect x="416" y="26" width="112" height="44" rx="6" fill="#CBCBCB" stroke="#CBCBCB" stroke-width="0.7" data-token="neutral.300"/>
+<text x="416" y="90" font-size="13">#CBCBCB</text>
+<text x="540" y="16" font-size="14">Muted mark</text>
+<rect x="540" y="26" width="112" height="44" rx="6" fill="#909090" stroke="#CBCBCB" stroke-width="0.7" data-token="neutral.500"/>
+<text x="540" y="90" font-size="13">#909090</text>
+<text x="664" y="16" font-size="14">Secondary text</text>
+<rect x="664" y="26" width="112" height="44" rx="6" fill="#666666" stroke="#CBCBCB" stroke-width="0.7" data-token="neutral.700"/>
+<text x="664" y="90" font-size="13">#666666</text>
+<text x="788" y="16" font-size="14">Ink</text>
+<rect x="788" y="26" width="112" height="44" rx="6" fill="#202020" stroke="#CBCBCB" stroke-width="0.7" data-token="neutral.900"/>
+<text x="788" y="90" font-size="13">#202020</text>
+<text x="912" y="16" font-size="14">Black</text>
+<rect x="912" y="26" width="112" height="44" rx="6" fill="#000000" stroke="#CBCBCB" stroke-width="0.7" data-token="neutral.black"/>
+<text x="912" y="90" font-size="13">#000000</text>
+</g>
+<g transform="translate(0 164)">
+<text x="24" y="54" font-size="16" font-weight="600">Surfaces</text>
+<text x="168" y="16" font-size="14">Warm</text>
+<rect x="168" y="26" width="112" height="44" rx="6" fill="#F4F1E9" stroke="#CBCBCB" stroke-width="0.7" data-token="near_neutral.warm"/>
+<text x="168" y="90" font-size="13">#F4F1E9</text>
+<text x="292" y="16" font-size="14">Cool</text>
+<rect x="292" y="26" width="112" height="44" rx="6" fill="#E6ECEE" stroke="#CBCBCB" stroke-width="0.7" data-token="near_neutral.cool"/>
+<text x="292" y="90" font-size="13">#E6ECEE</text>
+</g>
+<g transform="translate(0 264)" data-family="blue">
+<text x="24" y="54" font-size="16" font-weight="600">Blue</text>
+<text x="168" y="16" font-size="14">50</text>
+<rect x="168" y="26" width="112" height="44" rx="6" fill="#F4F6FA" stroke="#CBCBCB" stroke-width="0.7" data-token="blue.50"/>
+<text x="168" y="90" font-size="13">#F4F6FA</text>
+<text x="292" y="16" font-size="14">100</text>
+<rect x="292" y="26" width="112" height="44" rx="6" fill="#DBE2EF" stroke="#CBCBCB" stroke-width="0.7" data-token="blue.100"/>
+<text x="292" y="90" font-size="13">#DBE2EF</text>
+<text x="416" y="16" font-size="14">300</text>
+<rect x="416" y="26" width="112" height="44" rx="6" fill="#A3B9D9" stroke="#CBCBCB" stroke-width="0.7" data-token="blue.300"/>
+<text x="416" y="90" font-size="13">#A3B9D9</text>
+<text x="540" y="16" font-size="14">500</text>
+<rect x="540" y="26" width="112" height="44" rx="6" fill="#2F7DC1" stroke="#CBCBCB" stroke-width="0.7" data-token="blue.500"/>
+<text x="540" y="90" font-size="13">#2F7DC1</text>
+<text x="664" y="16" font-size="14">600</text>
+<rect x="664" y="26" width="112" height="44" rx="6" fill="#205A8D" stroke="#CBCBCB" stroke-width="0.7" data-token="blue.600"/>
+<text x="664" y="90" font-size="13">#205A8D</text>
+<text x="788" y="16" font-size="14">700</text>
+<rect x="788" y="26" width="112" height="44" rx="6" fill="#17466F" stroke="#CBCBCB" stroke-width="0.7" data-token="blue.700"/>
+<text x="788" y="90" font-size="13">#17466F</text>
+<text x="912" y="16" font-size="14">900</text>
+<rect x="912" y="26" width="112" height="44" rx="6" fill="#0B2B48" stroke="#CBCBCB" stroke-width="0.7" data-token="blue.900"/>
+<text x="912" y="90" font-size="13">#0B2B48</text>
+</g>
+<g transform="translate(0 364)" data-family="red">
+<text x="24" y="54" font-size="16" font-weight="600">Red</text>
+<text x="168" y="16" font-size="14">50</text>
+<rect x="168" y="26" width="112" height="44" rx="6" fill="#FCF4F4" stroke="#CBCBCB" stroke-width="0.7" data-token="red.50"/>
+<text x="168" y="90" font-size="13">#FCF4F4</text>
+<text x="292" y="16" font-size="14">100</text>
+<rect x="292" y="26" width="112" height="44" rx="6" fill="#F7DCDA" stroke="#CBCBCB" stroke-width="0.7" data-token="red.100"/>
+<text x="292" y="90" font-size="13">#F7DCDA</text>
+<text x="416" y="16" font-size="14">300</text>
+<rect x="416" y="26" width="112" height="44" rx="6" fill="#EDA7A2" stroke="#CBCBCB" stroke-width="0.7" data-token="red.300"/>
+<text x="416" y="90" font-size="13">#EDA7A2</text>
+<text x="540" y="16" font-size="14">500</text>
+<rect x="540" y="26" width="112" height="44" rx="6" fill="#E2421F" stroke="#CBCBCB" stroke-width="0.7" data-token="red.500"/>
+<text x="540" y="90" font-size="13">#E2421F</text>
+<text x="664" y="16" font-size="14">600</text>
+<rect x="664" y="26" width="112" height="44" rx="6" fill="#A62E14" stroke="#CBCBCB" stroke-width="0.7" data-token="red.600"/>
+<text x="664" y="90" font-size="13">#A62E14</text>
+<text x="788" y="16" font-size="14">700</text>
+<rect x="788" y="26" width="112" height="44" rx="6" fill="#83220D" stroke="#CBCBCB" stroke-width="0.7" data-token="red.700"/>
+<text x="788" y="90" font-size="13">#83220D</text>
+<text x="912" y="16" font-size="14">900</text>
+<rect x="912" y="26" width="112" height="44" rx="6" fill="#551305" stroke="#CBCBCB" stroke-width="0.7" data-token="red.900"/>
+<text x="912" y="90" font-size="13">#551305</text>
+</g>
+<g transform="translate(0 464)" data-family="yellow_green">
+<text x="24" y="54" font-size="16" font-weight="600">Yellow green</text>
+<text x="168" y="16" font-size="14">50</text>
+<rect x="168" y="26" width="112" height="44" rx="6" fill="#F7F9F4" stroke="#CBCBCB" stroke-width="0.7" data-token="yellow_green.50"/>
+<text x="168" y="90" font-size="13">#F7F9F4</text>
+<text x="292" y="16" font-size="14">100</text>
+<rect x="292" y="26" width="112" height="44" rx="6" fill="#E6ECDB" stroke="#CBCBCB" stroke-width="0.7" data-token="yellow_green.100"/>
+<text x="292" y="90" font-size="13">#E6ECDB</text>
+<text x="416" y="16" font-size="14">300</text>
+<rect x="416" y="26" width="112" height="44" rx="6" fill="#C3D2A4" stroke="#CBCBCB" stroke-width="0.7" data-token="yellow_green.300"/>
+<text x="416" y="90" font-size="13">#C3D2A4</text>
+<text x="540" y="16" font-size="14">500</text>
+<rect x="540" y="26" width="112" height="44" rx="6" fill="#96B332" stroke="#CBCBCB" stroke-width="0.7" data-token="yellow_green.500"/>
+<text x="540" y="90" font-size="13">#96B332</text>
+<text x="664" y="16" font-size="14">600</text>
+<rect x="664" y="26" width="112" height="44" rx="6" fill="#6D8322" stroke="#CBCBCB" stroke-width="0.7" data-token="yellow_green.600"/>
+<text x="664" y="90" font-size="13">#6D8322</text>
+<text x="788" y="16" font-size="14">700</text>
+<rect x="788" y="26" width="112" height="44" rx="6" fill="#556719" stroke="#CBCBCB" stroke-width="0.7" data-token="yellow_green.700"/>
+<text x="788" y="90" font-size="13">#556719</text>
+<text x="912" y="16" font-size="14">900</text>
+<rect x="912" y="26" width="112" height="44" rx="6" fill="#36420C" stroke="#CBCBCB" stroke-width="0.7" data-token="yellow_green.900"/>
+<text x="912" y="90" font-size="13">#36420C</text>
+</g>
+<g transform="translate(0 564)" data-family="gold">
+<text x="24" y="54" font-size="16" font-weight="600">Gold</text>
+<text x="168" y="16" font-size="14">50</text>
+<rect x="168" y="26" width="112" height="44" rx="6" fill="#FEF9F3" stroke="#CBCBCB" stroke-width="0.7" data-token="gold.50"/>
+<text x="168" y="90" font-size="13">#FEF9F3</text>
+<text x="292" y="16" font-size="14">100</text>
+<rect x="292" y="26" width="112" height="44" rx="6" fill="#FDECDA" stroke="#CBCBCB" stroke-width="0.7" data-token="gold.100"/>
+<text x="292" y="90" font-size="13">#FDECDA</text>
+<text x="416" y="16" font-size="14">300</text>
+<rect x="416" y="26" width="112" height="44" rx="6" fill="#FAD2A0" stroke="#CBCBCB" stroke-width="0.7" data-token="gold.300"/>
+<text x="416" y="90" font-size="13">#FAD2A0</text>
+<text x="540" y="16" font-size="14">500</text>
+<rect x="540" y="26" width="112" height="44" rx="6" fill="#F8B400" stroke="#CBCBCB" stroke-width="0.7" data-token="gold.500"/>
+<text x="540" y="90" font-size="13">#F8B400</text>
+<text x="664" y="16" font-size="14">600</text>
+<rect x="664" y="26" width="112" height="44" rx="6" fill="#B68300" stroke="#CBCBCB" stroke-width="0.7" data-token="gold.600"/>
+<text x="664" y="90" font-size="13">#B68300</text>
+<text x="788" y="16" font-size="14">700</text>
+<rect x="788" y="26" width="112" height="44" rx="6" fill="#916700" stroke="#CBCBCB" stroke-width="0.7" data-token="gold.700"/>
+<text x="788" y="90" font-size="13">#916700</text>
+<text x="912" y="16" font-size="14">900</text>
+<rect x="912" y="26" width="112" height="44" rx="6" fill="#5E4200" stroke="#CBCBCB" stroke-width="0.7" data-token="gold.900"/>
+<text x="912" y="90" font-size="13">#5E4200</text>
+</g>
+<g transform="translate(0 664)" data-family="purple">
+<text x="24" y="54" font-size="16" font-weight="600">Purple</text>
+<text x="168" y="16" font-size="14">50</text>
+<rect x="168" y="26" width="112" height="44" rx="6" fill="#F9F5F8" stroke="#CBCBCB" stroke-width="0.7" data-token="purple.50"/>
+<text x="168" y="90" font-size="13">#F9F5F8</text>
+<text x="292" y="16" font-size="14">100</text>
+<rect x="292" y="26" width="112" height="44" rx="6" fill="#EBDFE9" stroke="#CBCBCB" stroke-width="0.7" data-token="purple.100"/>
+<text x="292" y="90" font-size="13">#EBDFE9</text>
+<text x="416" y="16" font-size="14">300</text>
+<rect x="416" y="26" width="112" height="44" rx="6" fill="#D1B1CC" stroke="#CBCBCB" stroke-width="0.7" data-token="purple.300"/>
+<text x="416" y="90" font-size="13">#D1B1CC</text>
+<text x="540" y="16" font-size="14">500</text>
+<rect x="540" y="26" width="112" height="44" rx="6" fill="#B168A8" stroke="#CBCBCB" stroke-width="0.7" data-token="purple.500"/>
+<text x="540" y="90" font-size="13">#B168A8</text>
+<text x="664" y="16" font-size="14">600</text>
+<rect x="664" y="26" width="112" height="44" rx="6" fill="#814A7A" stroke="#CBCBCB" stroke-width="0.7" data-token="purple.600"/>
+<text x="664" y="90" font-size="13">#814A7A</text>
+<text x="788" y="16" font-size="14">700</text>
+<rect x="788" y="26" width="112" height="44" rx="6" fill="#663960" stroke="#CBCBCB" stroke-width="0.7" data-token="purple.700"/>
+<text x="788" y="90" font-size="13">#663960</text>
+<text x="912" y="16" font-size="14">900</text>
+<rect x="912" y="26" width="112" height="44" rx="6" fill="#41233D" stroke="#CBCBCB" stroke-width="0.7" data-token="purple.900"/>
+<text x="912" y="90" font-size="13">#41233D</text>
+</g>
+<g transform="translate(0 764)" data-family="coral">
+<text x="24" y="54" font-size="16" font-weight="600">Coral</text>
+<text x="168" y="16" font-size="14">50</text>
+<rect x="168" y="26" width="112" height="44" rx="6" fill="#FDF5F6" stroke="#CBCBCB" stroke-width="0.7" data-token="coral.50"/>
+<text x="168" y="90" font-size="13">#FDF5F6</text>
+<text x="292" y="16" font-size="14">100</text>
+<rect x="292" y="26" width="112" height="44" rx="6" fill="#F8E0E2" stroke="#CBCBCB" stroke-width="0.7" data-token="coral.100"/>
+<text x="292" y="90" font-size="13">#F8E0E2</text>
+<text x="416" y="16" font-size="14">300</text>
+<rect x="416" y="26" width="112" height="44" rx="6" fill="#F0B2B7" stroke="#CBCBCB" stroke-width="0.7" data-token="coral.300"/>
+<text x="416" y="90" font-size="13">#F0B2B7</text>
+<text x="540" y="16" font-size="14">500</text>
+<rect x="540" y="26" width="112" height="44" rx="6" fill="#E86B79" stroke="#CBCBCB" stroke-width="0.7" data-token="coral.500"/>
+<text x="540" y="90" font-size="13">#E86B79</text>
+<text x="664" y="16" font-size="14">600</text>
+<rect x="664" y="26" width="112" height="44" rx="6" fill="#AA4D57" stroke="#CBCBCB" stroke-width="0.7" data-token="coral.600"/>
+<text x="664" y="90" font-size="13">#AA4D57</text>
+<text x="788" y="16" font-size="14">700</text>
+<rect x="788" y="26" width="112" height="44" rx="6" fill="#873B44" stroke="#CBCBCB" stroke-width="0.7" data-token="coral.700"/>
+<text x="788" y="90" font-size="13">#873B44</text>
+<text x="912" y="16" font-size="14">900</text>
+<rect x="912" y="26" width="112" height="44" rx="6" fill="#58242A" stroke="#CBCBCB" stroke-width="0.7" data-token="coral.900"/>
+<text x="912" y="90" font-size="13">#58242A</text>
+</g>
+</g>
+</svg>

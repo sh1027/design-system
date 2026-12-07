@@ -7,9 +7,19 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Check source and release assets
+      - name: Generate palette assets
+        run: python3 scripts/generate.py --write
+      - name: Check committed guides and previews
+        run: |
+          git diff --exit-code -- design-system.json color
+          untracked_assets=$(git ls-files --others --exclude-standard -- color)
+          if [ -n "$untracked_assets" ]; then
+            printf '%s\n' "$untracked_assets"
+            exit 1
+          fi
+      - name: Check palette sources and exports
         run: python3 scripts/validate.py
-      - name: Check generated adapters
+      - name: Check generated files
         run: python3 scripts/generate.py --check
-      - name: Test installer
+      - name: Test generation and installation
         run: python3 -m unittest discover -s tests

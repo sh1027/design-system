@@ -1,0 +1,34 @@
+# Color
+
+Default: **@@DEFAULT_PALETTE@@**.
+
+| Palette | Swatches |
+|---|---|
+@@PALETTE_ROWS@@
+
+Each `palettes/<name>/` keeps `palette.json`, `README.md`, `swatches.svg` (base colors) and `swatches_full.svg` (all tones) in Git. Adapters are generated locally and in CI.
+
+## Add or update
+
+Create or edit `palettes/<name>/palette.json`. Core fields are `name`, `version`, `tokens`, `roles.background`, `roles.text` and `series.default`. `name` matches the folder; HEX values use uppercase 8-bit sRGB. `usage_notes` and `text_on_base_fill` provide usage advice.
+
+Minimal definition:
+
+```json
+{
+  "name": "example", "version": "1.0.0",
+  "tokens": {"paper": {"hex": "#FFFFFF"}, "ink": {"hex": "#202020"}},
+  "roles": {"background": "paper", "text": "ink"},
+  "series": {"default": ["ink"]}
+}
+```
+
+From the repository root:
+
+```sh
+python3 scripts/generate.py --write
+```
+
+Use `--write --default <name>` to select a default. Include regenerated README/SVG files with palette revisions.
+
+[Adapter setup](ADAPTERS.md)

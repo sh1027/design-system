@@ -9,12 +9,15 @@ import shutil
 import tempfile
 from pathlib import Path
 
+from generate import expected_outputs, write_outputs
+
 ROOT = Path(__file__).resolve().parents[1]
 SKILL = ROOT / "skills/visual-design"
 MARKER = ".design-system-managed.json"
 OWNER = "design-system/visual-design"
 START = "<!-- design-system:visual-design:start -->"
 END = "<!-- design-system:visual-design:end -->"
+INSTRUCTION_BLOCK = f"{START}\n## Visual design\n\nUse the installed `visual-design` skill for visual deliverables.\n{END}"
 
 
 def locations(agent: str, home: Path, custom_home: bool) -> tuple[Path, Path]:
@@ -57,7 +60,7 @@ def render_instructions(existing: str, snippet: str) -> str:
     raise RuntimeError("Malformed or duplicate visual-design instruction markers; resolve them manually.")
 
 
-def install_skill(destination: Path, mode: str) -> None:
+def install_skill(destination: Path, mode: str, reference_files: list[Path]) -> None:
     ensure_owned_or_missing(destination)
     destination.parent.mkdir(parents=True, exist_ok=True)
     with tempfile.TemporaryDirectory(prefix=".visual-design-stage-", dir=destination.parent) as temp:
@@ -69,8 +72,10 @@ def install_skill(destination: Path, mode: str) -> None:
             (refs / "design-system.json").symlink_to(ROOT / "design-system.json")
             (refs / "color").symlink_to(ROOT / "color", target_is_directory=True)
         else:
-            shutil.copy2(ROOT / "design-system.json", refs / "design-system.json")
-            shutil.copytree(ROOT / "color", refs / "color", ignore=shutil.ignore_patterns("__pycache__", "*.pyc"))
+            for source in reference_files:
+                target = refs / source.relative_to(ROOT)
+                target.parent.mkdir(parents=True, exist_ok=True)
+                shutil.copy2(source, target)
         (stage / MARKER).write_text(json.dumps({"managed_by": OWNER, "mode": mode}, indent=2) + "\n", encoding="utf-8")
         ensure_owned_or_missing(destination)
         old = Path(temp) / "old"
@@ -95,18 +100,21 @@ def main() -> int:
     agents = ("claude", "codex") if args.agent == "both" else (args.agent,)
     planned = []
     try:
+        outputs = expected_outputs()
         # Check for collisions and malformed markers before modifying either agent.
         for agent in agents:
             destination, instructions = locations(agent, home, args.home is not None)
             ensure_owned_or_missing(destination)
             before = after = None
             if args.instructions:
-                snippet = (SKILL / "GLOBAL-INSTRUCTIONS.md").read_text(encoding="utf-8")
                 before = instructions.read_bytes().decode("utf-8") if instructions.exists() else ""
-                after = render_instructions(before, snippet)
+                after = render_instructions(before, INSTRUCTION_BLOCK)
             planned.append((agent, destination, instructions, before, after))
+        write_outputs(outputs)
+        references = sorted({*outputs, *(ROOT / "color").glob("*.md"),
+                             *(ROOT / "color/palettes").glob("*/palette.json")})
         for agent, destination, instructions, before, after in planned:
-            install_skill(destination, args.mode)
+            install_skill(destination, args.mode, references)
             print(f"{agent}: installed {destination} ({args.mode})")
             if after is not None:
                 current = instructions.read_bytes().decode("utf-8") if instructions.exists() else ""

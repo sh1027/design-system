@@ -1,22 +1,35 @@
 # Color
 
-This area contains canonical color definitions, palette-specific usage rules, visual references, and adapters for applications. Each palette is independently documented and versioned under `palettes/<palette-name>/`.
+Default: **kimono-vivid**.
 
-## Available palettes
-
-| Palette | Purpose |
+| Palette | Swatches |
 |---|---|
-| [wa-academic](palettes/wa-academic/README.md) | A role-based palette for academic and technical communication. |
-| [kimono-vivid](palettes/kimono-vivid/README.md) | A kimono-inspired palette combining vivid accents with softer supporting colors. |
+| [kimono-vivid](palettes/kimono-vivid/README.md) | [<img src="palettes/kimono-vivid/swatches.svg" alt="kimono-vivid" height="50">](palettes/kimono-vivid/swatches_full.svg) |
+| [wa-academic](palettes/wa-academic/README.md) | [<img src="palettes/wa-academic/swatches.svg" alt="wa-academic" height="50">](palettes/wa-academic/swatches_full.svg) |
 
-The active default is defined in [`design-system.json`](../design-system.json). Each palette's JSON is the single source of truth for exact color values, roles, and ordering. Do not infer missing values or treat application-generated tints as canonical.
+Each `palettes/<name>/` keeps `palette.json`, `README.md`, `swatches.svg` (base colors) and `swatches_full.svg` (all tones) in Git. Adapters are generated locally and in CI.
 
-## Use
+## Add or update
 
-Open the selected palette's README for its preview, usage specification, accessibility notes, and platform-specific instructions.
+Create or edit `palettes/<name>/palette.json`. Core fields are `name`, `version`, `tokens`, `roles.background`, `roles.text` and `series.default`. `name` matches the folder; HEX values use uppercase 8-bit sRGB. `usage_notes` and `text_on_base_fill` provide usage advice.
 
-## Add a palette
+Minimal definition:
 
-Add a folder under `palettes/<name>/` containing the canonical definition, usage guide, and preview. Register their paths in [`design-system.json`](../design-system.json). Set `default_palette` to a registered name to change the default; the shared skill follows the registry.
+```json
+{
+  "name": "example", "version": "1.0.0",
+  "tokens": {"paper": {"hex": "#FFFFFF"}, "ink": {"hex": "#202020"}},
+  "roles": {"background": "paper", "text": "ink"},
+  "series": {"default": ["ink"]}
+}
+```
 
-The shared validator checks both palettes. `wa-academic` has an adapter generator; `kimono-vivid` is distributed as fixed assets. Include validation for any new palette.
+From the repository root:
+
+```sh
+python3 scripts/generate.py --write
+```
+
+Use `--write --default <name>` to select a default. Include regenerated README/SVG files with palette revisions.
+
+[Adapter setup](ADAPTERS.md)

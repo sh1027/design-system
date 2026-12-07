@@ -1,0 +1,69 @@
+"""Palette colors and series generated from the canonical JSON definition."""
+from __future__ import annotations
+
+from pathlib import Path
+from types import MappingProxyType
+from typing import Mapping
+
+NAME: str = @@NAME@@
+VERSION: str = @@VERSION@@
+TOKENS: Mapping[str, str] = MappingProxyType(@@TOKENS@@)
+_PRESETS: dict[str, tuple[str, ...]] = @@PRESETS@@
+_MARKERS: tuple[str, ...] = @@MARKERS@@
+_LINESTYLES: tuple[str, ...] = @@LINESTYLES@@
+NEUTRALS: tuple[str, ...] = @@NEUTRALS@@
+NEAR_NEUTRALS: tuple[str, ...] = @@NEAR_NEUTRALS@@
+EXTENDED: tuple[str, ...] = @@EXTENDED@@
+
+
+def color(token: str) -> str:
+    """Return exact encoded sRGB HEX; unknown tokens raise KeyError."""
+    return TOKENS[token]
+
+
+def series(preset: str = "default", *, kind: str | None = None) -> tuple[str, ...]:
+    """Return an ordered series; ``kind`` is an alias for ``preset``."""
+    selected = kind if kind is not None else preset
+    if selected not in _PRESETS:
+        raise ValueError(f"Unknown series {selected!r}; choose from {tuple(_PRESETS)}.")
+    return tuple(TOKENS[token] for token in _PRESETS[selected])
+
+
+def markers() -> tuple[str, ...]:
+    """Return markers in category order."""
+    return _MARKERS
+
+
+def linestyles() -> tuple[str, ...]:
+    """Return line styles in category order."""
+    return _LINESTYLES
+
+
+def plot_style(index: int, preset: str = "default") -> dict[str, str]:
+    """Return the color, marker and line style for one category index."""
+    values = series(preset)
+    if isinstance(index, bool) or not isinstance(index, int) or not 0 <= index < len(values):
+        raise IndexError(f"Series index must be an integer in [0, {len(values) - 1}].")
+    return {"color": values[index], "marker": _MARKERS[index % len(_MARKERS)],
+            "linestyle": _LINESTYLES[index % len(_LINESTYLES)]}
+
+
+def style_path() -> Path:
+    """Return the style path for explicit use with plt.style.context()."""
+    return Path(__file__).with_name(f"{NAME}.mplstyle")
+
+
+CATEGORICAL: tuple[str, ...] = series()
+ACCENT_1: str = @@ACCENT_1@@
+ACCENT_2: str = @@ACCENT_2@@
+if "recommended_three" in _PRESETS:
+    THREE: tuple[str, ...] = series("recommended_three")
+if "recommended_four_with_control" in _PRESETS:
+    FOUR_WITH_CONTROL: tuple[str, ...] = series("recommended_four_with_control")
+
+__all__ = ["NAME", "VERSION", "TOKENS", "NEUTRALS", "NEAR_NEUTRALS", "ACCENT_1", "ACCENT_2",
+           "EXTENDED", "CATEGORICAL", "color", "series", "plot_style", "markers", "linestyles", "style_path"]
+if "recommended_three" in _PRESETS:
+    __all__.append("THREE")
+if "recommended_four_with_control" in _PRESETS:
+    __all__.append("FOUR_WITH_CONTROL")

@@ -1,17 +1,19 @@
 {
   "schema_version": 1,
   "name": "design-system",
-  "default_palette": "wa-academic",
+  "default_palette": "kimono-vivid",
   "palettes": {
-    "wa-academic": {
-      "definition": "color/palettes/wa-academic/wa-academic.json",
-      "guidelines": "color/palettes/wa-academic/WA-ACADEMIC.md",
-      "preview": "color/palettes/wa-academic/swatches.svg"
-    },
     "kimono-vivid": {
-      "definition": "color/palettes/kimono-vivid/kimono-vivid.json",
-      "guidelines": "color/palettes/kimono-vivid/KIMONO-VIVID.md",
-      "preview": "color/palettes/kimono-vivid/swatches.svg"
+      "definition": "color/palettes/kimono-vivid/palette.json",
+      "guidelines": "color/palettes/kimono-vivid/README.md",
+      "preview": "color/palettes/kimono-vivid/swatches.svg",
+      "preview_full": "color/palettes/kimono-vivid/swatches_full.svg"
+    },
+    "wa-academic": {
+      "definition": "color/palettes/wa-academic/palette.json",
+      "guidelines": "color/palettes/wa-academic/README.md",
+      "preview": "color/palettes/wa-academic/swatches.svg",
+      "preview_full": "color/palettes/wa-academic/swatches_full.svg"
     }
   }
 }
